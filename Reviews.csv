@@ -1,0 +1,1003 @@
+Restaurant Type,Response Type,Review,Status
+Thai,Negative,The chicken in the curry was dry and tasted old.,Unique or 1st occurrence
+Japanese,Positive,The tempura was crispy and not greasy.,Unique or 1st occurrence
+Chinese,Negative,The dishes were all overly salty and lacked any real flavor. The service was also slow and inattentive.,Unique or 1st occurrence
+Mexican,Positive,The fajitas were sizzling and delicious. Perfect for sharing with friends.,Unique or 1st occurrence
+Italian,Negative,"I was really disappointed with the pizza. The crust was too thick and chewy, and the toppings were sparse.",Unique or 1st occurrence
+Mexican,Positive,"I can't say enough good things about this Mexican restaurant. The carnitas were so tender and flavorful, and the margaritas were the perfect balance of sweet and sour. The atmosphere is also really fun and lively. Definitely worth a visit!",Unique or 1st occurrence
+Mexican,Positive,"I can't recommend this Mexican restaurant enough! The tacos al pastor were some of the best I've ever had, and the margaritas were delicious too. The service was also fantastic.",Unique or 1st occurrence
+American,Positive,The burger was cooked to perfection and the fries were crispy and delicious. The staff was friendly and attentive.,Unique or 1st occurrence
+Mexican,Positive,"This Mexican restaurant has some of the best chips and salsa I've ever had! The guacamole was also delicious, and the tacos were perfectly seasoned. The service was great too.",Unique or 1st occurrence
+French,Negative,The mussels were overcooked and rubbery.,Unique or 1st occurrence
+Vietnamese,Positive,Fresh chicken salad,Unique or 1st occurrence
+American,Negative,The green beans were overcooked and mushy.,Unique or 1st occurrence
+Indian,Positive,The tandoori chicken is always tender and juicy.,Unique or 1st occurrence
+Chinese,Negative,The General Tso's Chicken was a disappointment. The chicken was dry and the sauce was bland.,Unique or 1st occurrence
+Chinese,Negative,"The chicken lo mein was dry and lacked any real chicken, with a strange aftertaste.",Unique or 1st occurrence
+Mexican,Positive,The chile rellenos were amazing! Perfectly cooked with a crispy outside and a deliciously cheesy filling. Will definitely be back for more.,Unique or 1st occurrence
+Chinese,Positive,The Fried Rice was absolutely delicious. It had the perfect amount of flavor and was cooked to perfection.,Unique or 1st occurrence
+Italian,Negative,The spaghetti was undercooked and stuck together in clumps. It was hard to eat.,Unique or 1st occurrence
+Italian,Negative,The decor was outdated and uninviting. It felt like we were eating in a museum.,Unique or 1st occurrence
+American,Positive,"The milkshake was thick and creamy, and the service was friendly and attentive.",Unique or 1st occurrence
+American,Positive,The pulled pork was smokey and delicious.,Unique or 1st occurrence
+Italian,Negative,The restaurant was really hot and stuffy. It made it hard to enjoy the food.,Unique or 1st occurrence
+American,Positive,"The burger was juicy and perfectly cooked, and the fries were crispy and delicious.",Unique or 1st occurrence
+Italian,Negative,The pizza was cold and tasted like it had been sitting out for a while.,Unique or 1st occurrence
+Indian,Positive,The best Indian food I've had in a long time.,Unique or 1st occurrence
+Japanese,Negative,"The teriyaki chicken was dry and lacked flavor. The rice was also overcooked and clumpy. Overall, not a great dish.",Unique or 1st occurrence
+French,Negative,"The beef bourguignon was tough and overcooked, and the staff was unfriendly.",Unique or 1st occurrence
+American,Positive,The loaded potato skins were cheesy and delicious.,Unique or 1st occurrence
+Chinese,Negative,The spring rolls were dry and flavorless. They were definitely not worth the price.,Unique or 1st occurrence
+Thai,Negative,"The tom yum soup was too sour and lacked depth of flavor, and the restaurant was poorly ventilated.",Unique or 1st occurrence
+French,Positive,"The cheese board was a delightful way to end the meal, with a great selection of cheeses and fruits.",Unique or 1st occurrence
+Thai,Negative,The red curry was watery and lacked any depth of flavor.,Unique or 1st occurrence
+Indian,Positive,The paneer tikka is always a hit.,Unique or 1st occurrence
+Japanese,Negative,The edamame was overcooked and tasted like it had been sitting out for a while. Not a good start to the meal.,Unique or 1st occurrence
+Chinese,Positive,The Sweet and Sour Pork was a great choice. The sauce was perfectly balanced and the pork was cooked just right.,Unique or 1st occurrence
+American,Negative,The baked potato was undercooked.,Unique or 1st occurrence
+French,Negative,"The steak frites were a letdown - the steak was overcooked and dry, and the fries were limp and tasteless. For the price, we expected much better.",Unique or 1st occurrence
+Indian,Negative,The pakoras were greasy and had a strange aftertaste.,Unique or 1st occurrence
+Thai,Negative,The green curry was way too spicy and I couldn't even finish it.,Unique or 1st occurrence
+Chinese,Positive,The ma po tofu had just the right amount of spice and the tofu was cooked perfectly. It was a really satisfying dish.,Unique or 1st occurrence
+Italian,Positive,The risotto was creamy and flavorful and the cannolis were a perfect dessert. The service was impeccable.,Unique or 1st occurrence
+Italian,Positive,I had an amazing experience at this Italian restaurant. The pasta was cooked perfectly al dente and the sauce was delicious.,Unique or 1st occurrence
+American,Positive,"The burgers were juicy and flavorful, and the fries were crispy and well-seasoned. I was very satisfied with my meal.",Unique or 1st occurrence
+Indian,Positive,The aloo gobi is the perfect vegetarian comfort food.,Unique or 1st occurrence
+French,Negative,The bouillabaisse was watery and tasteless.,Unique or 1st occurrence
+Indian,Positive,The lamb vindaloo is perfectly spicy and delicious.,Unique or 1st occurrence
+Italian,Negative,The pizza was cold and soggy.,Unique or 1st occurrence
+Japanese,Positive,The bento box had a good variety of items and was a great value for the price. The tempura shrimp was particularly good and the sushi rolls were fresh.,Unique or 1st occurrence
+Mexican,Positive,The guacamole was some of the best I've ever had! It had the perfect amount of spice and was so fresh. I could eat it all day.,Unique or 1st occurrence
+Indian,Negative,"The dishes lacked any real spice or flavor, and the naan was cold and tough. The service was also slow and inattentive.",Unique or 1st occurrence
+French,Positive,The steak frites at this restaurant were some of the best I've had. The steak was cooked to perfection and the fries were crispy and delicious. The service was attentive,Unique or 1st occurrence
+Thai,Positive,The chicken panang curry was rich and flavorful - it's definitely a must-try.,Unique or 1st occurrence
+French,Positive,"This French restaurant is an absolute gem. From the moment we walked in, we were greeted warmly and made to feel right at home. The food was simply amazing, with the escargot being a standout dish. The coq au vin was also excellent, with the chicken being cooked to perfection and the sauce being rich and flavorful. The service was attentive and friendly, and the atmosphere was cozy and inviting. We will definitely be back.",Unique or 1st occurrence
+French,Positive,The coq au vin was rich and savory.,Unique or 1st occurrence
+Vietnamese,Positive,"The bun cha here is delicious! The pork is perfectly seasoned and grilled, and the noodles and veggies are fresh and flavorful. The dipping sauce is also the perfect complement. Highly recommend this place!",Unique or 1st occurrence
+Thai,Negative,The tom yum soup was too sour and not enjoyable.,Unique or 1st occurrence
+Japanese,Positive,The tonkatsu was perfectly breaded and cooked to a crispy golden brown. The accompanying dipping sauce was a perfect complement to the dish.,Unique or 1st occurrence
+French,Negative,The coquilles Saint-Jacques were gritty and had a fishy taste.,Unique or 1st occurrence
+Indian,Positive,The chicken biryani is so flavorful and satisfying.,Unique or 1st occurrence
+French,Negative,The ratatouille was under-seasoned and lacked depth.,Unique or 1st occurrence
+Chinese,Positive,The Beef and Broccoli was cooked to perfection. The beef was tender and the broccoli was crisp.,Unique or 1st occurrence
+Indian,Positive,"Great atmosphere, friendly staff, and amazing food.",Unique or 1st occurrence
+American,Negative,The garlic bread was burnt and tasted bitter.,Unique or 1st occurrence
+Mexican,Positive,"This Mexican restaurant has some of the best fajitas I've ever had. The meat was perfectly cooked and seasoned, and the peppers and onions were caramelized to perfection. The chips and salsa were also delicious, and the service was great. I'll definitely be back.",Unique or 1st occurrence
+Vietnamese cuisine,Positive,"This restaurant has the best pho in town. The broth is rich and flavorful, and the meat is always tender. Their shrimp spring rolls are also really delicious.",Unique or 1st occurrence
+French,Negative,"The beef bourguignon was a major disappointment. The meat was dry and tough, and the sauce was watery and bland. The side of mashed potatoes was cold and under-seasoned. Definitely not worth the price.",Unique or 1st occurrence
+Thai,Negative,The spring rolls were greasy and lacked any real flavor.,Unique or 1st occurrence
+Mexican,Positive,The guacamole was fresh and flavorful.,Unique or 1st occurrence
+Mexican,Positive,The carne asada plate was a great value and tasted amazing! The steak was perfectly seasoned and cooked to perfection.,Unique or 1st occurrence
+Vietnamese,Positive,"The pho here is amazing! The broth is so flavorful, and the noodles and meat are cooked perfectly. The spring rolls are also delicious, especially with the peanut sauce. Highly recommend this place for any pho lover!",Unique or 1st occurrence
+Italian,Negative,The pizza was cold and the toppings were soggy. It seemed like it had been sitting out for a while.,Unique or 1st occurrence
+American,Negative,The cornbread was dry and crumbly.,Unique or 1st occurrence
+Vietnamese,Positive,"The banh xeo here is amazing! The crepe is crispy and filled with fresh veggies and shrimp, and the dipping sauce is the perfect complement. The pho is also delicious, with a rich and flavorful broth.",Unique or 1st occurrence
+French,Negative,The steak frites were overcooked and tough.,Unique or 1st occurrence
+Italian,Negative,The pizza was burnt and the toppings were sparse. The service was slow and the restaurant was noisy.,Unique or 1st occurrence
+Vietnamese,Positive,"This restaurant has the best egg rolls I've ever had. They're crispy on the outside and filled with flavorful meat and veggies on the inside. The pho is also delicious, with a rich and flavorful broth.",Unique or 1st occurrence
+Thai,Positive,"The papaya salad had a perfect balance of sweet, sour, and spicy - I could eat this every day.",Unique or 1st occurrence
+Italian,Positive,"The risotto was cooked to perfection and bursting with flavor, and the wine selection was impressive.",Unique or 1st occurrence
+Italian,Negative,The pizza was burnt on the bottom and the toppings were sparse. The service was also unprofessional and inattentive.,Unique or 1st occurrence
+Chinese,Negative,"The noodles were overcooked and greasy, and the staff was rude.",Unique or 1st occurrence
+Thai,Negative,The fried rice was greasy and lacked any real flavor.,Unique or 1st occurrence
+Japanese,Negative,The miso soup at this restaurant was too salty and had a strange aftertaste.,Unique or 1st occurrence
+Chinese,Positive,The Wonton Soup was so good. The broth was flavorful and the wontons were delicious.,Unique or 1st occurrence
+Vietnamese,Positive,Crispy fried rolls,Unique or 1st occurrence
+Chinese,Negative,The beef and broccoli was not good. The beef was tough and the sauce lacked any real flavor.,Unique or 1st occurrence
+French,Negative,The mussels were gritty and had an off flavor.,Unique or 1st occurrence
+Mexican,Positive,"The churros at this Mexican restaurant were a hit! They were perfectly crispy on the outside and soft on the inside, and the cinnamon sugar was heavenly.",Unique or 1st occurrence
+American,Positive,The burgers at this American restaurant were the best I've ever had! The patties were so juicy and the buns were perfectly toasted.,Unique or 1st occurrence
+Greek,Positive,The gyros were packed with flavor and the tzatziki sauce was the,Unique or 1st occurrence
+Chinese,Negative,The crab rangoons were greasy and tasted like they had been fried in old oil.,Unique or 1st occurrence
+Indian,Positive,The biryani is always cooked to perfection.,Unique or 1st occurrence
+French,Positive,"The boeuf bourguignon was simply amazing - tender chunks of beef, slow-cooked in red wine with carrots, onions, and mushrooms. The flavors were complex and deeply satisfying. A must-try for any French food lover!",Unique or 1st occurrence
+Indian,Negative,The paneer dish was too spicy and gave me indigestion.,Unique or 1st occurrence
+Japanese,Negative,The sushi at this restaurant was not very fresh and had a strange aftertaste.,Unique or 1st occurrence
+Thai,Positive,The red curry had a complex depth of flavor and the chicken was cooked to perfection.,Unique or 1st occurrence
+Thai,Positive,The coconut soup was a comforting bowl of goodness - I'll definitely be back for more.,Unique or 1st occurrence
+Indian,Positive,The onion bhaji is always crispy and tasty.,Unique or 1st occurrence
+Japanese,Positive,The okonomiyaki was a fun and unique dish. The mix of ingredients was tasty and the sauce on top added a nice sweetness.,Unique or 1st occurrence
+American,Positive,The pancakes at this American restaurant were fluffy and had just the right amount of sweetness. The bacon was crispy and delicious.,Unique or 1st occurrence
+Vietnamese,Negative,The pho at this Vietnamese restaurant was disappointing. The broth was too salty and lacked the depth of flavor that I was expecting.,Unique or 1st occurrence
+Mexican,Negative,The service was slow and unattentive. The margaritas were too sweet and lacked any real tequila flavor. The churros were overcooked and dry.,Unique or 1st occurrence
+Chinese,Negative,The sesame tofu was dry and lacked any real sesame flavor,Unique or 1st occurrence
+Chinese,Negative,The fried wontons were greasy and tasted like they had been sitting out for too long.,Unique or 1st occurrence
+Chinese,Negative,The Egg Foo Young was a disaster. The vegetables were overcooked and the egg was rubbery.,Unique or 1st occurrence
+Thai,Positive,The beef noodle soup was comforting and flavorful - it's the perfect meal for a cold day.,Unique or 1st occurrence
+Indian,Positive,The vegetarian thali is a great value.,Unique or 1st occurrence
+Italian,Negative,The waiter spilled wine on my shirt and didn't apologize.,Unique or 1st occurrence
+French,Negative,"Unfortunately, our experience at this French restaurant was not a good one. The food was lackluster, with the onion soup being particularly disappointing. The duck confit was dry and lacked any real flavor, and the steak frites was overcooked and tough. The service was also subpar, with our waiter being inattentive and forgetful. Overall, a forgettable dining experience.",Unique or 1st occurrence
+Chinese,Positive,The Kung Pao Chicken was absolutely delicious! It had the perfect amount of spice and was cooked to perfection.,Unique or 1st occurrence
+Italian,Positive,The pasta was cooked to perfection and the sauce was delicious. I would definitely come back to this restaurant again.,Unique or 1st occurrence
+Chinese,Positive,The Ma Po Tofu was excellent. The tofu was perfectly cooked and the sauce was spicy and flavorful.,Unique or 1st occurrence
+Chinese,Positive,The Chicken and Broccoli was cooked to perfection. The chicken was tender and the broccoli was crisp.,Unique or 1st occurrence
+Thai,Positive,"The spring rolls were crispy and flavorful, and the dipping sauce was the perfect accompaniment.",Unique or 1st occurrence
+American,Positive,The burger at this American restaurant was juicy and flavorful. The fries were crispy and perfectly salted.,Unique or 1st occurrence
+Indian,Positive,The dal makhani is creamy and flavorful.,Unique or 1st occurrence
+Mexican,Positive,"The chilaquiles were the perfect brunch food. Crunchy tortilla chips, tangy sauce, and runny eggs.",Unique or 1st occurrence
+Chinese,Negative,"The chicken chow mein was dry and lacked flavor, with chewy noodles.",Unique or 1st occurrence
+Indian,Negative,"Mediocre food, unclean environment, disappointing experience.",Unique or 1st occurrence
+French,Positive,"The crêpes Suzette were flambéed tableside, with a delicious orange sauce and a hint of brandy.",Unique or 1st occurrence
+Chinese,Positive,The Shrimp Fried Rice was amazing. The shrimp were cooked perfectly and the rice was full of flavor.,Unique or 1st occurrence
+Japanese,Negative,The miso soup was too salty and had an artificial taste to it. The sashimi was also not very fresh and had a strange texture. Disappointing overall.,Unique or 1st occurrence
+Indian,Negative,"Disappointing food, bland and overpriced, won't be back.",Unique or 1st occurrence
+Japanese,Negative,The donburi at this restaurant was a letdown. The meat was tough and the rice was dry.,Unique or 1st occurrence
+Thai,Positive,The chicken satay was perfectly cooked and the peanut sauce was deliciously addictive.,Unique or 1st occurrence
+Indian,Positive,"Flavorful and authentic dishes, great service, loved it!",Unique or 1st occurrence
+Thai,Negative,The chicken satay was dry and flavorless. I wouldn't recommend it.,Unique or 1st occurrence
+Japanese,Positive,The hand rolls were a standout dish. The seaweed was crispy and the fillings were fresh and flavorful.,Unique or 1st occurrence
+Italian,Negative,The pizza was greasy and the crust was too thick. The service was also slow and inattentive.,Unique or 1st occurrence
+Thai,Negative,The green curry with tofu was a disaster. The tofu was undercooked and the sauce was watery.,Unique or 1st occurrence
+Indian,Negative,The food was bland and lacking in flavor.,Unique or 1st occurrence
+Indian,Positive,"Mouthwatering chana masala, clean and welcoming atmosphere, great experience.",Unique or 1st occurrence
+Italian,Negative,"The seafood linguine was supposed to have a tomato-based sauce, but it was too watery and had no flavor. The restaurant was also very noisy and crowded.",Unique or 1st occurrence
+Chinese,Negative,"The shrimp fried rice was dry and lacked flavor, with overcooked shrimp.",Unique or 1st occurrence
+American,Positive,The BBQ pulled chicken sandwich was tender and delicious.,Unique or 1st occurrence
+Chinese,Positive,The wonton soup was so comforting and flavorful. The broth had a great depth of flavor and the wontons were perfectly cooked.,Unique or 1st occurrence
+Thai,Positive,The vegetable fried rice had a great assortment of vegetables and was the perfect side dish.,Unique or 1st occurrence
+French,Negative,The soufflé was undercooked and tasted like raw eggs.,Unique or 1st occurrence
+Vietnamese,Negative,"Really disappointed with the banh mi here. The bread was stale and the filling was lacking in flavor. The vermicelli bowl was also pretty bland. Service was slow and unfriendly. Not worth the price. (Banh mi, vermicelli bowl)",Unique or 1st occurrence
+Chinese,Negative,The Shrimp Fried Rice was a letdown. The shrimp were overcooked and the rice was dry.,Unique or 1st occurrence
+Mexican,Negative,The queso was greasy and flavorless.,Unique or 1st occurrence
+Mexican,Negative,"The food at this Mexican restaurant was extremely disappointing. The tacos were dry and flavorless, and the service was slow and inattentive. I would not recommend this place to anyone looking for authentic Mexican cuisine.",Unique or 1st occurrence
+French,Positive,The foie gras was exquisite. It melted in my mouth and was perfectly complemented by the fig compote. The service was top-notch as well.,Unique or 1st occurrence
+Mexican,Positive,"I am always on the hunt for good Mexican food, and this restaurant did not disappoint. The tacos were excellent, with tender, flavorful meat and freshly made tortillas. The salsa was also delicious and had a nice spicy kick. Overall, a great experience!",Unique or 1st occurrence
+French,Positive,"The quiche Lorraine was outstanding - perfectly flaky crust and a creamy, flavorful filling with just the right amount of cheese and bacon. Served with a side salad, it was the ideal light lunch.",Unique or 1st occurrence
+Indian,Negative,"Awful food, unprofessional service, definitely won't come back.",Unique or 1st occurrence
+Indian,Positive,The biryani was packed with flavor and the mango lassi was the perfect complement. The staff was attentive and friendly.,Unique or 1st occurrence
+Italian,Negative,"The pasta dish was supposed to have a creamy sauce, but it was too thick and had a strange texture. The restaurant was also understaffed and chaotic.",Unique or 1st occurrence
+Italian,Positive,The tiramisu at this Italian restaurant was so delicious. It was creamy and had the perfect amount of coffee flavor.,Unique or 1st occurrence
+Mexican,Negative,"I had high hopes for this Mexican restaurant, but was extremely disappointed with the food. The flavors were all over the place and nothing really stood out. The service was also subpar and left me feeling unimpressed.",Unique or 1st occurrence
+Indian,Negative,The chutneys were stale and tasted like they were leftover from yesterday.,Unique or 1st occurrence
+Chinese,Negative,"The moo shu vegetables were dry and lacked any real vegetables, with a strange aftertaste.",Unique or 1st occurrence
+Japanese,Positive,The agedashi tofu was delicate and flavorful. The sauce had a perfect balance of umami and saltiness.,Unique or 1st occurrence
+Japanese,Negative,The miso soup was lukewarm and tasted like it had been sitting out for a while.,Unique or 1st occurrence
+Japanese,Positive,The udon noodles were cooked to perfection and the broth was so flavorful. I could eat this every day.,Unique or 1st occurrence
+Chinese,Positive,The Sesame Chicken was absolutely delicious. The chicken was crispy and the sauce was perfect.,Unique or 1st occurrence
+Indian,Negative,The service was slow and inattentive.,Unique or 1st occurrence
+Mexican,Negative,The beans were underseasoned and boring.,Unique or 1st occurrence
+Vietnamese cuisine,Positive,"The bun bo hue at this restaurant is fantastic. The broth is spicy and flavorful, and the beef is so tender. I also love their egg rolls, which are always crispy and packed with flavor.",Unique or 1st occurrence
+Mexican,Negative,The refried beans were undercooked and had a weird texture.,Unique or 1st occurrence
+Thai,Negative,The noodles in the pad see ew were clumped together and tasted rubbery.,Unique or 1st occurrence
+French,Negative,The salade niçoise had brown lettuce and was overdressed.,Unique or 1st occurrence
+Italian,Positive,The gnocchi at this Italian restaurant melted in my mouth. The sauce was rich and the portion size was perfect.,Unique or 1st occurrence
+Thai,Negative,The beef larb was way too spicy for me. I couldn't taste anything else.,Unique or 1st occurrence
+Vietnamese,Positive,Beef stew noodle soup,Unique or 1st occurrence
+Mexican,Positive,"The guacamole and salsa were both fresh and flavorful, and the tacos were packed with delicious toppings. I would highly recommend this restaurant.",Unique or 1st occurrence
+Japanese,Positive,"The sushi was fresh and delicious, and the miso soup was the perfect start to the meal. The service was also very attentive.",Unique or 1st occurrence
+Indian,Positive,The masala chai is the perfect way to end a meal.,Unique or 1st occurrence
+Mexican,Positive,The fish tacos were so delicious! The fish was perfectly cooked and the toppings were fresh and flavorful. Will definitely be back for more.,Unique or 1st occurrence
+French,Negative,The bouillabaisse was too salty and had an artificial taste.,Unique or 1st occurrence
+Japanese,Negative,The soba noodles at this restaurant were mushy and the dipping sauce was bland.,Unique or 1st occurrence
+French,Positive,"The coq au vin was rich and flavorful, and the wine pairing was spot on.",Unique or 1st occurrence
+Italian,Negative,The risotto was undercooked and crunchy. It was almost like eating rice pudding.,Unique or 1st occurrence
+Chinese,Negative,The sweet and sour chicken was overly sweet and lacked,Unique or 1st occurrence
+French,Negative,The tarte tatin was burnt and had a tough crust.,Unique or 1st occurrence
+Japanese,Positive,"The tempura was perfectly crispy and light, and the dipping sauce was flavorful.",Unique or 1st occurrence
+Chinese,Negative,The mapo tofu was too spicy and lacked the traditional numbing flavor.,Unique or 1st occurrence
+American,Positive,The steak at this American restaurant was cooked to perfection! It was juicy and flavorful and the sides were delicious as well.,Unique or 1st occurrence
+Mexican,Positive,The tacos were loaded with fresh ingredients and the guacamole was the perfect accompaniment. The margaritas were also delicious.,Unique or 1st occurrence
+Italian,Negative,The gnocchi was undercooked and had a weird texture.,Unique or 1st occurrence
+Japanese,Negative,The ramen at this restaurant was disappointing. The broth was bland and the noodles were overcooked.,Unique or 1st occurrence
+Thai,Positive,The pineapple fried rice was the perfect mix of sweet and savory. I couldn't get enough!,Unique or 1st occurrence
+Vietnamese cuisine,Negative,The food at this restaurant was very average. The pho was lacking in flavor and the spring rolls were soggy. The service was also quite slow.,Unique or 1st occurrence
+Vietnamese,Positive,Tender braised fish,Unique or 1st occurrence
+Indian,Negative,The samosas at this Indian restaurant were cold and soggy. The chutney was too spicy and overpowered the taste of the filling.,Unique or 1st occurrence
+Thai,Negative,The tofu in the curry was mushy and unappetizing.,Unique or 1st occurrence
+Thai,Negative,The pad thai was dry and lacked flavor.,Unique or 1st occurrence
+Chinese,Negative,The kung pao chicken at this Chinese restaurant was disappointing. The chicken was tough and the sauce was too sweet.,Unique or 1st occurrence
+Vietnamese,Positive,Flavorful sandwich bites,Unique or 1st occurrence
+Indian,Negative,"Poorly cooked food, slow service, overall not satisfied.",Unique or 1st occurrence
+Chinese,Negative,The sweet and sour pork was tough and tasted like it had been reheated multiple times.,Unique or 1st occurrence
+American,Positive,The ribs were fall-off-the-bone tender.,Unique or 1st occurrence
+Thai,Negative,The chicken in the panang curry was tough and dry.,Unique or 1st occurrence
+Indian,Negative,The raita was watery and tasted like it had been watered down.,Unique or 1st occurrence
+Indian,Negative,The biryani had too many whole spices which were overpowering.,Unique or 1st occurrence
+Japanese,Positive,The katsu curry at this restaurant was the best I've ever had. The curry sauce was rich and the chicken was perfectly fried.,Unique or 1st occurrence
+Mexican,Positive,"The nachos were absolutely amazing. The cheese was melted to perfection and the toppings were generous. The margaritas were also great, perfectly blended and not too sweet.",Unique or 1st occurrence
+Chinese,Positive,The kung pao chicken was incredible! It had just the right amount of spice and was cooked perfectly. The portion size was also very generous.,Unique or 1st occurrence
+Vietnamese,Positive,"The bun rieu here is out of this world! The broth is tangy and savory, and the crab cake is perfectly cooked. I also love the fresh herbs and lime that come with it.",Unique or 1st occurrence
+Mexican,Negative,The prices were way too high for the quality of the food.,Unique or 1st occurrence
+Chinese,Positive,I ordered the Beef and Broccoli and it was amazing. The beef was so tender and the broccoli was cooked perfectly.,Unique or 1st occurrence
+Mexican,Positive,"The mole sauce was incredible. Rich, complex, and absolutely delicious.",Unique or 1st occurrence
+French,Negative,"The steak frites at this French restaurant were a disappointment. The steak was overcooked and tough, and the fries were soggy.",Unique or 1st occurrence
+French,Positive,"The croque-monsieur was one of the best I've ever had, with perfectly melted cheese and ham.",Unique or 1st occurrence
+Indian,Negative,The chicken tikka masala at this Indian restaurant was too salty and the chicken was overcooked.,Unique or 1st occurrence
+Italian,Negative,The lasagna was burnt on the edges and tasted like it had been sitting under a heat lamp for too long. The service was also unresponsive.,Unique or 1st occurrence
+Indian,Positive,The food is consistently excellent.,Unique or 1st occurrence
+Chinese,Positive,The flavors in each dish were exceptional and the presentation was beautiful. The service was also top-notch.,Unique or 1st occurrence
+Thai,Negative,The mango sticky rice was dry and lacked the sweet flavor it should have had.,Unique or 1st occurrence
+French,Negative,"I was really disappointed with the escargot at this restaurant. They were overcooked and tough, and the garlic butter sauce was too salty. The rest of our meal was just okay, but not worth the price.",Unique or 1st occurrence
+Chinese,Negative,The moo shu chicken was dry and lacked the traditional savory flavor.,Unique or 1st occurrence
+French,Positive,"The croissants at this French restaurant were amazing! They were buttery, flaky, and had just the right amount of sweetness.",Unique or 1st occurrence
+Indian,Positive,The butter chicken at this Indian restaurant was heavenly! The sauce was so rich and creamy and the chicken was so tender.,Unique or 1st occurrence
+Italian,Negative,The pizza toppings were cold and the cheese wasn't melted properly.,Unique or 1st occurrence
+French,Positive,"The coq au vin was superb - tender, flavorful, and perfectly cooked. The sauce was rich and savory, and the accompanying mashed potatoes were the perfect complement. Highly recommend this dish!",Unique or 1st occurrence
+Vietnamese cuisine,Negative,The food at this restaurant was very bland and uninspired. The pho lacked flavor and the spring rolls were very basic. I wouldn't recommend it.,Unique or 1st occurrence
+Vietnamese,Positive,"This restaurant serves the best banh mi sandwiches in town. The bread is crispy on the outside and soft on the inside, and the fillings are always fresh and delicious. The service is also excellent.",Unique or 1st occurrence
+Vietnamese cuisine,Negative,The food at this restaurant was really disappointing. The pho lacked flavor and the service was slow and uninterested.,Unique or 1st occurrence
+French,Negative,"Our recent visit to this French restaurant left us disappointed. The pâté was dry and lacking in flavor, and the duck confit was overcooked and tough. The service was slow and inattentive, with our waiter seeming more interested in chatting with his coworkers than attending to our table. Overall, not a memorable dining experience.",Unique or 1st occurrence
+Indian,Positive,The service is always prompt and attentive.,Unique or 1st occurrence
+Japanese,Negative,I had high hopes for this place but was disappointed with the ramen. The broth was bland and the noodles were overcooked.,Unique or 1st occurrence
+American,Negative,The clam chowder was too salty.,Unique or 1st occurrence
+Thai,Positive,The green curry at this Thai restaurant was amazing! The vegetables were so fresh and the sauce had the perfect amount of heat.,Unique or 1st occurrence
+Chinese,Negative,The Sweet and Sour Pork was a disaster. The pork was tough and the sauce was too sweet.,Unique or 1st occurrence
+Japanese,Negative,The sushi rolls were poorly prepared and lacked flavor.,Unique or 1st occurrence
+Japanese,Positive,The chirashi bowl at this restaurant was incredible. The fish was so fresh and it was presented beautifully.,Unique or 1st occurrence
+Indian,Positive,Everything is always so fresh and flavorful.,Unique or 1st occurrence
+Mexican,Negative,The tacos were disappointing and lacked flavor.,Unique or 1st occurrence
+Italian,Negative,The pizza was soggy and the toppings were undercooked. The service was also rude and unprofessional.,Unique or 1st occurrence
+French,Negative,The quiche Lorraine was burnt and tasted like old eggs.,Unique or 1st occurrence
+Vietnamese,Positive,The spring rolls at this Vietnamese restaurant were fresh and flavorful. The peanut dipping sauce was a perfect complement.,Unique or 1st occurrence
+Greek,Positive,The lamb chops were cooked to perfection and the Greek fries were a unique and delicious side. The staff was welcoming and attentive.,Unique or 1st occurrence
+Japanese,Positive,The chirashi bowl was beautiful and delicious. The fish was so fresh and the rice was perfectly seasoned.,Unique or 1st occurrence
+Japanese,Positive,The matcha ice cream at this restaurant was amazing. It was creamy and had just the right amount of sweetness.,Unique or 1st occurrence
+Italian,Negative,The lasagna was burnt on the edges and the filling was bland.,Unique or 1st occurrence
+Thai,Positive,The Pad Thai was incredible and the spice level was just right. The atmosphere was cozy and inviting.,Unique or 1st occurrence
+Chinese,Positive,The Chicken Fried Rice was delicious. The chicken was cooked perfectly and the rice was full of flavor.,Unique or 1st occurrence
+French,Positive,"The onion soup was rich and flavorful, with a perfectly melted layer of cheese on top.",Unique or 1st occurrence
+Indian,Positive,The samosas are a must-try. So delicious!,Unique or 1st occurrence
+Thai,Negative,The pad thai at this Thai restaurant was a disappointment. The noodles were clumpy and the sauce lacked flavor.,Unique or 1st occurrence
+Vietnamese cuisine,Positive,"The bun cha at this restaurant is amazing. The pork is perfectly grilled and the vermicelli noodles are so fresh. I also love their summer rolls, which are light and refreshing.",Unique or 1st occurrence
+Mexican,Positive,The enchiladas were stuffed with flavorful ingredients and the churros were a delicious dessert. The staff was friendly and welcoming.,Unique or 1st occurrence
+Japanese,Positive,The gyoza dumplings were crispy and had a flavorful filling. The dipping sauce was also delicious and had a nice tanginess to it.,Unique or 1st occurrence
+Indian,Negative,"Disappointing meal, overpriced menu, wouldn't recommend to others.",Unique or 1st occurrence
+Mexican,Negative,The rice was overcooked and mushy. Not a great side dish.,Unique or 1st occurrence
+Japanese,Negative,The service here was terrible. Our waiter was rude and dismissive and made the whole dining experience unpleasant.,Unique or 1st occurrence
+Chinese,Negative,The moo shu pork was a letdown. The pancakes were dry and the filling lacked any real flavor.,Unique or 1st occurrence
+Vietnamese,Negative,"Disappointed with the pho here. The broth lacked depth and the noodles were overcooked. The spring rolls were also pretty average. Service was slow and not very friendly. Wouldn't come back. (Pho, spring rolls)",Unique or 1st occurrence
+Italian,Positive,The tiramisu was delicious and creamy.,Unique or 1st occurrence
+Italian,Negative,The pasta was overcooked and the sauce was bland. I was disappointed with my meal and wouldn't come back to this restaurant.,Unique or 1st occurrence
+Japanese,Negative,The udon noodles were overcooked and mushy.,Unique or 1st occurrence
+American,Negative,The baked beans were dry and flavorless.,Unique or 1st occurrence
+Thai,Positive,The pad thai at this Thai restaurant was delicious! It had the perfect blend of sweet and spicy flavors.,Unique or 1st occurrence
+Indian,Negative,The biryani was overcooked and the rice was mushy.,Unique or 1st occurrence
+Mexican,Negative,The chips and salsa were very disappointing. The chips were stale and the salsa tasted like it came from a jar.,Unique or 1st occurrence
+Thai,Negative,The red curry lacked any real depth of flavor and tasted like it had been sitting out.,Unique or 1st occurrence
+American,Positive,The burger was juicy and flavorful.,Unique or 1st occurrence
+Mexican,Positive,The margaritas were perfectly blended and the guacamole was fresh and flavorful.,Unique or 1st occurrence
+Mexican,Negative,The margaritas were the only good thing about this Mexican restaurant. The food was greasy and lacked flavor.,Unique or 1st occurrence
+Mexican,Positive,"I absolutely loved the food at this Mexican restaurant. The carne asada was perfectly seasoned and cooked to perfection, and the grilled veggies were a great complement. The margaritas were also top-notch and paired perfectly with the food. Can't wait to come back!",Unique or 1st occurrence
+Italian,Negative,The garlic bread was burnt and had a bitter taste.,Unique or 1st occurrence
+American,Positive,The fish and chips were crispy and delicious.,Unique or 1st occurrence
+Mexican,Positive,The shrimp cocktail was so fresh and delicious! The shrimp were perfectly cooked and the tomato-based sauce was so flavorful.,Unique or 1st occurrence
+Mexican,Negative,"I was not impressed with the service at this restaurant. Our waiter seemed uninterested and took a long time to take our order. The food was good, but the experience was soured by the poor service.",Unique or 1st occurrence
+Mexican,Positive,"The churros were the highlight of the meal! They were hot, crispy, and the caramel sauce was the perfect touch.",Unique or 1st occurrence
+Chinese,Positive,The dim sum at this Chinese restaurant was a feast for the senses! Each dish was perfectly cooked and beautifully presented.,Unique or 1st occurrence
+Vietnamese,Positive,Delicious broth!,Unique or 1st occurrence
+Chinese,Positive,The dumplings were amazing and the hot and sour soup was just what I needed on a cold day.,Unique or 1st occurrence
+Mexican,Positive,"The guacamole was fresh and had just the right amount of seasoning. The tacos were delicious, especially the carnitas. The salsa had a nice kick to it, but wasn't too spicy.",Unique or 1st occurrence
+French,Positive,"The duck liver pâté was delicious and decadent, with a great depth of flavor.",Unique or 1st occurrence
+Thai,Positive,The mango sticky rice was the perfect ending to a fantastic meal - it was the right amount of sweet and the rice was cooked to perfection.,Unique or 1st occurrence
+Greek,Negative,The moussaka at this Greek restaurant was dry and overcooked. The eggplant was tough and the béchamel sauce was lumpy.,Unique or 1st occurrence
+Japanese,Positive,The ramen here is out of this world. I particularly enjoyed the spicy miso broth and the tender slices of pork.,Unique or 1st occurrence
+Chinese,Negative,The sesame tofu was really oily and lacked any real flavor. I would not recommend this dish.,Unique or 1st occurrence
+Mexican,Negative,I was really disappointed with the enchiladas. The sauce was bland and the chicken was dry. Not what I was expecting at all.,Unique or 1st occurrence
+American,Negative,The mac and cheese was bland.,Unique or 1st occurrence
+American,Negative,The fries were cold and stale.,Unique or 1st occurrence
+Mexican,Negative,"My experience at this Mexican restaurant was not great. The food was greasy and lacked flavor, and the drinks were weak. The service was also slow and inattentive. I wouldn't recommend this place.",Unique or 1st occurrence
+French,Negative,"The escargot was a major letdown. They were rubbery and overcooked, and the garlic butter sauce was bland. The rest of our meal was mediocre at best. Not worth the price.",Unique or 1st occurrence
+Vietnamese,Positive,Crab and asparagus soup,Unique or 1st occurrence
+Vietnamese,Positive,"The pho here is amazing! The broth is rich and flavorful, and the beef is tender and cooked to perfection. I also love the fresh herbs and lime that come on the side.",Unique or 1st occurrence
+Japanese,Negative,The ramen was too salty and the pork was overcooked. The noodles were also mushy and lacked texture. Not worth the price.,Unique or 1st occurrence
+Chinese,Negative,The Hot and Sour Soup was awful. The broth was too sour and the spices were overpowering.,Unique or 1st occurrence
+Italian,Negative,The calamari was overcooked and rubbery. I couldn't eat more than a few bites.,Unique or 1st occurrence
+Japanese,Positive,The bento box at this Japanese restaurant was a feast for the eyes and the stomach! Each item was beautifully presented and delicious.,Unique or 1st occurrence
+Greek,Positive,"The lamb was tender and flavorful, and the tzatziki sauce was creamy and delicious. The staff were also friendly and attentive.",Unique or 1st occurrence
+Vietnamese,Positive,The pho at this Vietnamese restaurant had the most flavorful broth I've ever had. The meat was tender and the herbs were fresh.,Unique or 1st occurrence
+French,Negative,The salade nicoise was wilted and had a sour taste.,Unique or 1st occurrence
+Mexican,Negative,The service was incredibly slow. It took forever to get our food and drinks.,Unique or 1st occurrence
+Chinese,Negative,The lo mein was greasy and tasted like it had been sitting out for a long time.,Unique or 1st occurrence
+Vietnamese,Positive,Grilled fish dish,Unique or 1st occurrence
+Indian,Positive,"Delicious curries, fresh naan, friendly staff, will return soon.",Unique or 1st occurrence
+Japanese,Positive,I came here for the udon noodles and I was not disappointed. The noodles had a great texture and the broth was flavorful without being too salty.,Unique or 1st occurrence
+Vietnamese,Negative,"Mediocre bun cha and spring rolls. The pork was dry and lacking in flavor, and the vermicelli was overcooked. The spring rolls were also pretty average. Service was slow and unfriendly. Wouldn't come back. (Bun cha, spring rolls)",Unique or 1st occurrence
+Chinese,Positive,The Hot and Sour Soup was perfect. The broth was flavorful and the spices were just right.,Unique or 1st occurrence
+French,Positive,"The cheese plate was a delightful end to the meal. The selection was varied and delicious, and the portions were generous. The waiter was knowledgeable and helpful in making our choices.",Unique or 1st occurrence
+Vietnamese cuisine,Positive,"The pho at this restaurant is out of this world. The broth is rich and flavorful, and the noodles are perfectly cooked. I also love their spring rolls, which are always fresh and packed with delicious ingredients.",Unique or 1st occurrence
+French,Positive,"The foie gras here is exceptional. It's rich, buttery, and melts in your mouth. The presentation is beautiful as well. The service is top-notch and the ambiance is elegant. Highly recommend for a special occasion.",Unique or 1st occurrence
+Japanese,Negative,"The tempura was a bit greasy and lacked flavor. The vegetables were soggy and the shrimp was overcooked. Overall, a disappointing dish.",Unique or 1st occurrence
+Chinese,Negative,"The garlic chicken was dry and lacked any real garlic flavor, with overcooked vegetables.",Unique or 1st occurrence
+French,Negative,The quiche Lorraine was cold and rubbery.,Unique or 1st occurrence
+Chinese,Positive,The Spring Rolls were fantastic. They were perfectly fried and the filling was flavorful.,Unique or 1st occurrence
+French,Negative,The foie gras was overcooked and had a metallic taste.,Unique or 1st occurrence
+Japanese,Negative,The ramen broth was too salty and overwhelmed the other flavors in the dish.,Unique or 1st occurrence
+Chinese,Positive,The Orange Chicken was fantastic. The chicken was crispy and the sauce was flavorful without being too sweet.,Unique or 1st occurrence
+Mexican,Positive,The tamales were incredible! The masa was so tender and the filling was flavorful without being too spicy. Will definitely be back for more.,Unique or 1st occurrence
+Chinese,Positive,The Wonton Noodle Soup was absolutely delicious. The broth was flavorful and the wontons were cooked perfectly.,Unique or 1st occurrence
+Chinese,Negative,"The shrimp lo mein was dry and lacked any real shrimp, with a strange aftertaste.",Unique or 1st occurrence
+Mexican,Negative,I ordered the burrito and was disappointed to find that it was mostly rice and beans with very little meat. I expected more for the price.,Unique or 1st occurrence
+Chinese,Negative,The hot and sour soup was too salty and had a strange aftertaste.,Unique or 1st occurrence
+Indian,Negative,The chicken tikka masala was way too salty.,Unique or 1st occurrence
+Italian,Negative,The waiter got my order wrong twice and seemed annoyed when I asked him to fix it.,Unique or 1st occurrence
+American,Negative,The ribs were dry and overcooked.,Unique or 1st occurrence
+Indian,Positive,"Delicious dosas, friendly staff, great value for money, recommend.",Unique or 1st occurrence
+French,Negative,The escargots were gritty and underseasoned.,Unique or 1st occurrence
+Japanese,Positive,The yakisoba noodles were cooked just right and had a good mix of vegetables and meat. The portion size was generous as well.,Unique or 1st occurrence
+French,Positive,"The coq au vin was cooked to perfection, with a rich and flavorful sauce.",Unique or 1st occurrence
+Chinese,Positive,The lo mein was flavorful and not greasy.,Unique or 1st occurrence
+Thai,Positive,The pad see ew was amazing and the Tom Yum soup was the perfect start to the meal. The staff was friendly and attentive.,Unique or 1st occurrence
+Japanese,Positive,This Japanese restaurant has the best sushi in town. The fish is always fresh and the rolls are perfectly prepared.,Unique or 1st occurrence
+Indian,Positive,The baingan bharta is so flavorful and delicious.,Unique or 1st occurrence
+Thai,Negative,The coconut milk in the green curry had curdled and made the dish inedible.,Unique or 1st occurrence
+Chinese,Negative,The fried wontons were really greasy and lacked any real flavor. I would not order these again.,Unique or 1st occurrence
+Mexican,Negative,The queso dip was watery and lacked any real flavor. I was really disappointed since it's usually one of my favorite dishes.,Unique or 1st occurrence
+American,Positive,The chicken sandwich was crispy and delicious.,Unique or 1st occurrence
+Thai,Positive,"The tom kha gai was a perfect blend of sweet, sour, and spicy - I'll definitely be ordering it again.",Unique or 1st occurrence
+Japanese,Positive,The gyoza here are some of the best I've had. The filling was flavorful and the dumpling skin had the perfect amount of chewiness.,Unique or 1st occurrence
+American,Negative,The sweet potato fries were undercooked and soggy.,Unique or 1st occurrence
+Chinese,Positive,"The General Tso's Chicken was amazing. The chicken was crispy on the outside and juicy on the inside, and the sauce was the perfect balance of sweet and spicy.",Unique or 1st occurrence
+Italian,Negative,The carbonara sauce was too salty and had a strange aftertaste.,Unique or 1st occurrence
+Japanese,Negative,The fried rice was bland and lacked any real flavor. Disappointing.,Unique or 1st occurrence
+Thai,Negative,The panang curry was too sweet and lacked any real spice.,Unique or 1st occurrence
+Italian,Positive,The pasta was cooked al dente and the sauce was flavorful and rich. The staff were also attentive and friendly.,Unique or 1st occurrence
+Italian,Positive,"The tiramisu at this Italian restaurant was incredible! It was light, fluffy, and had just the right amount of espresso flavor.",Unique or 1st occurrence
+Chinese,Negative,The lo mein was really greasy and lacked flavor. I was disappointed with this dish.,Unique or 1st occurrence
+Indian,Negative,"Poor quality food, dirty environment, won't be returning.",Unique or 1st occurrence
+Italian,Negative,The lasagna was cold and tasted like it had been reheated. The salad was also limp and wilted.,Unique or 1st occurrence
+Mexican,Negative,The chips and salsa were the only redeeming part of my meal at this Mexican restaurant. The enchiladas were bland and overcooked.,Unique or 1st occurrence
+Mexican,Negative,The tacos were bland and the meat was tough. The rice and beans were also flavorless. The chips were stale and the salsa was too spicy.,Unique or 1st occurrence
+Thai,Positive,"The tom yum soup at this Thai restaurant was exactly what I needed on a cold day. It was spicy, sour, and comforting all at once.",Unique or 1st occurrence
+French,Positive,"The foie gras was exquisite, with a smooth and velvety texture and a delicious, delicate flavor.",Unique or 1st occurrence
+Vietnamese,Negative,"Soggy, oily pancake",Unique or 1st occurrence
+Japanese,Negative,The tempura was greasy and lacked flavor.,Unique or 1st occurrence
+American,Positive,The mac and cheese was the ultimate comfort food and the chicken tenders were perfectly crispy. Great service too.,Unique or 1st occurrence
+Vietnamese,Positive,"This place has amazing pho. The broth is so flavorful and the noodles are cooked perfectly. I also loved the spring rolls, they were so fresh and delicious. The service was great too, very friendly and attentive. Highly recommend! (Pho, spring rolls)",Unique or 1st occurrence
+Italian,Positive,The bruschetta at this Italian restaurant was so fresh and flavorful. The tomatoes and basil were a perfect combination.,Unique or 1st occurrence
+Chinese,Negative,The hot and spicy beef was not good. The beef was tough and the sauce lacked any real flavor other,Unique or 1st occurrence
+Indian,Positive,The mango lassi is the perfect drink to cool down with.,Unique or 1st occurrence
+American,Positive,The steak was perfectly cooked and the mashed potatoes were creamy and delicious. The ambiance was cozy and inviting.,Unique or 1st occurrence
+Japanese,Positive,The sushi rolls were creative and delicious. I particularly enjoyed the spicy tuna and avocado roll.,Unique or 1st occurrence
+Chinese,Negative,"The orange chicken was overcooked and dry, with an overly sweet sauce.",Unique or 1st occurrence
+Mexican,Negative,The enchiladas were soggy and the sauce tasted like it came from a can. The tortilla chips were stale and the salsa was too chunky. The service was also slow and inattentive.,Unique or 1st occurrence
+Greek,Positive,The tzatziki at this Greek restaurant was the best I've ever had! It was so creamy and had the perfect balance of garlic and cucumber flavors.,Unique or 1st occurrence
+Mexican,Negative,The service was terrible. Our waitress was rude and uninterested in our needs. I won't be returning.,Unique or 1st occurrence
+Thai,Negative,The tom yum soup had a weird taste and was definitely not fresh.,Unique or 1st occurrence
+Italian,Negative,"The pasta was overcooked and mushy, and the sauce tasted like it came out of a jar. Not worth the price.",Unique or 1st occurrence
+Thai,Positive,"The panang curry was delicious. The sauce was rich and flavorful, and the chicken was cooked perfectly.",Unique or 1st occurrence
+Italian,Negative,The bread was stale and the olive oil tasted off. Not a good start to the meal.,Unique or 1st occurrence
+Indian,Negative,"Tasteless dishes, slow service, not worth the trip.",Unique or 1st occurrence
+French,Negative,The escargots were dry and overcooked.,Unique or 1st occurrence
+Japanese,Positive,The tempura was light and crispy without being greasy. I particularly enjoyed the shrimp and sweet potato tempura.,Unique or 1st occurrence
+Vietnamese,Negative,The pho ga was really disappointing. The broth was very bland and lacked the usual depth of flavor. The chicken was also overcooked and dry.,Unique or 1st occurrence
+Chinese,Negative,"The beef and broccoli was tough and the broccoli was overcooked, with an unappetizing brown sauce.",Unique or 1st occurrence
+Thai,Positive,The green papaya salad was refreshing and had a great balance of flavors. It was the perfect starter.,Unique or 1st occurrence
+Japanese,Positive,The miso soup was excellent and had just the right amount of saltiness. The sashimi platter was also fresh and delicious. I particularly enjoyed the salmon and tuna.,Unique or 1st occurrence
+Japanese,Positive,The ramen was incredible and the broth had so much flavor. The pork belly was cooked perfectly and melted in my mouth. I would definitely recommend this dish to anyone.,Unique or 1st occurrence
+Japanese,Positive,The teriyaki salmon was perfectly cooked and the sauce was a perfect balance of sweet and savory.,Unique or 1st occurrence
+French,Negative,"The ratatouille was a letdown. The vegetables were overcooked and mushy, and the dish lacked any real depth of flavor. Disappointing, especially considering the high price.",Unique or 1st occurrence
+Vietnamese,Positive,"This place has amazing bun cha! The pork is so tender and flavorful, and the vermicelli is perfectly cooked. The spring rolls are also delicious. Service is always friendly and attentive. Highly recommend! (Bun cha, spring rolls)",Unique or 1st occurrence
+French,Negative,The ratatouille had an odd aftertaste and was greasy.,Unique or 1st occurrence
+Japanese,Positive,The soba noodles were amazing. They had a nice chewiness and the dipping sauce was so flavorful.,Unique or 1st occurrence
+Japanese,Negative,The udon noodles were undercooked and chewy.,Unique or 1st occurrence
+French,Positive,This French restaurant has the best escargot I've ever had. The garlic butter sauce was divine.,Unique or 1st occurrence
+French,Negative,"The escargot was rubbery and overcooked, and the atmosphere was stuffy.",Unique or 1st occurrence
+American,Positive,The fried catfish was crispy and tender.,Unique or 1st occurrence
+Japanese,Positive,The bento box was a great value for the amount of food you get. I particularly enjoyed the teriyaki chicken and the vegetable tempura.,Unique or 1st occurrence
+Mexican,Negative,I ordered the enchiladas and they were very disappointing. The sauce tasted like it came from a can and the filling was bland. Not worth the price.,Unique or 1st occurrence
+Chinese,Positive,The dumplings were steamed to perfection.,Unique or 1st occurrence
+Vietnamese,Positive,Light rice crepes,Unique or 1st occurrence
+Mexican,Negative,The salsa verde was watery and lacked flavor.,Unique or 1st occurrence
+Mexican,Positive,The churros were so crispy and delicious! The cinnamon-sugar coating was the perfect touch.,Unique or 1st occurrence
+Thai,Positive,The green curry was amazing and the coconut rice was the perfect complement. The staff was friendly and attentive.,Unique or 1st occurrence
+Chinese,Positive,The Dumplings were fantastic. They were perfectly steamed and the filling was flavorful.,Unique or 1st occurrence
+Japanese,Negative,The sashimi platter had a fishy odor and the texture was off.,Unique or 1st occurrence
+Vietnamese,Negative,"The bun cha was very disappointing. The pork was dry and overcooked, and the sauce was overly sweet. I was really hoping for more.",Unique or 1st occurrence
+Japanese,Positive,The chirashi bowl was fresh and full of different types of sashimi. The tuna and yellowtail were particularly delicious. A great option for sushi lovers.,Unique or 1st occurrence
+Italian,Negative,"The seafood pasta dish was supposed to have clams and mussels, but we only found a few tiny pieces. The sauce was also too salty.",Unique or 1st occurrence
+French,Positive,"My husband and I had an incredible meal at this French restaurant last night. We started with the escargot, which was cooked to perfection and had just the right amount of garlic butter. For our entrees, my husband had the duck breast and I had the coq au vin. Both were delicious and expertly prepared. The service was impeccable as well, with our waiter being attentive and knowledgeable about the menu. We will definitely be back!",Unique or 1st occurrence
+Japanese,Positive,"The sashimi platter was amazing. The fish was so fresh and the presentation was beautiful. I also loved the wasabi, which had a nice kick to it.",Unique or 1st occurrence
+French,Positive,"The ratatouille was a delicious and healthy side dish, filled with fresh vegetables and herbs.",Unique or 1st occurrence
+Indian,Positive,"Flavorful biryani, welcoming ambiance, prompt service, highly recommend.",Unique or 1st occurrence
+Chinese,Positive,The Orange Beef was fantastic. The beef was crispy and the sauce was flavorful without being too sweet.,Unique or 1st occurrence
+French,Positive,"The duck confit was cooked to perfection, with a crispy skin and tender, flavorful meat. The accompanying roasted vegetables were also delicious. The service was attentive and friendly.",Unique or 1st occurrence
+Italian,Positive,The pasta was cooked to perfection and the sauce was amazing!,Unique or 1st occurrence
+Mexican,Positive,The horchata was the perfect way to cool down after a spicy meal.,Unique or 1st occurrence
+French,Positive,"The bouillabaisse soup was so delicious, with a perfect combination of seafood and broth.",Unique or 1st occurrence
+Thai,Negative,"The pad thai was dry and lacked flavor, and the service was slow.",Unique or 1st occurrence
+Mexican,Positive,The mole enchiladas were so flavorful and delicious! The sauce was rich and complex and the chicken filling was tender and juicy.,Unique or 1st occurrence
+French,Positive,"The mussels in white wine sauce were the perfect starter, with plump and juicy mussels.",Unique or 1st occurrence
+French,Negative,"The escargot was overcooked and tough, and the flavors were underwhelming. The service was also slow and inattentive.",Unique or 1st occurrence
+Italian,Negative,The seafood pasta was incredibly salty and almost inedible. I couldn't finish it.,Unique or 1st occurrence
+Thai,Positive,The green beans with chili and garlic were the perfect side dish - the beans were crisp and the sauce had just the right amount of heat.,Unique or 1st occurrence
+Chinese,Positive,The Steamed Dumplings were so good. The dumplings were perfectly cooked and the filling was flavorful.,Unique or 1st occurrence
+French,Negative,The duck confit was dry and tough.,Unique or 1st occurrence
+Chinese,Negative,The hot and sour soup was way too salty and lacked any real depth of flavor. I would not order this again.,Unique or 1st occurrence
+French,Negative,The bouef bourguignon was dry and lacked seasoning.,Unique or 1st occurrence
+Thai,Positive,The green papaya salad had just the right amount of tang and the peanuts added the perfect crunch.,Unique or 1st occurrence
+Japanese,Positive,The omakase at this restaurant was a culinary journey. Each course was beautifully presented and full of flavor.,Unique or 1st occurrence
+Japanese,Positive,The salmon nigiri was fresh and had a nice texture. The wasabi added a good kick without overpowering the flavor of the fish.,Unique or 1st occurrence
+Chinese,Negative,The orange chicken was not good. The chicken was dry and the sauce was overly sweet.,Unique or 1st occurrence
+Korean,Positive,The bibimbap at this Korean restaurant was a delight! The flavors and textures were so balanced and the portions were generous.,Unique or 1st occurrence
+Mexican,Negative,"My meal at this Mexican restaurant was really disappointing. The food was bland and lacked any real flavor, and the service was slow and inattentive. I wouldn't recommend this place.",Unique or 1st occurrence
+Japanese,Positive,The tempura was light and crispy and the udon noodles were delicious. The service was excellent.,Unique or 1st occurrence
+Japanese,Positive,The udon noodles at this restaurant were delicious. The broth was flavorful and the noodles had a nice texture.,Unique or 1st occurrence
+Mexican,Negative,The restaurant was too hot and uncomfortable.,Unique or 1st occurrence
+French,Positive,"The tarte Tatin was a highlight of the meal - warm, buttery pastry topped with caramelized apples and a dollop of crème fraîche. The perfect ending to a delicious French dinner.",Unique or 1st occurrence
+Japanese,Positive,The miso soup was the perfect start to my meal. It had just the right amount of saltiness and the tofu was soft and silky.,Unique or 1st occurrence
+Chinese,Negative,The moo shu pork was dry and lacked the traditional savory flavor.,Unique or 1st occurrence
+French,Positive,"The duck confit was the highlight of the meal, crispy skin with tender meat and a delicious sauce.",Unique or 1st occurrence
+Thai,Positive,I loved the basil chicken - the flavors were bold and the chicken was tender.,Unique or 1st occurrence
+Chinese,Negative,"The fried rice was dry and lacked flavor, and the vegetables in it were overcooked.",Unique or 1st occurrence
+Italian,Positive,"The lasagna at this Italian restaurant was the ultimate comfort food. The layers of pasta, sauce, and cheese were so satisfying.",Unique or 1st occurrence
+French,Negative,The ratatouille was too oily and the vegetables were overcooked.,Unique or 1st occurrence
+Italian,Positive,The garlic bread at this Italian restaurant was so good. The bread was warm and the garlic butter was so flavorful.,Unique or 1st occurrence
+Japanese,Negative,The service here was so slow. It took forever to get our food and our drinks were never refilled.,Unique or 1st occurrence
+American,Negative,The mashed potatoes were lumpy and underseasoned.,Unique or 1st occurrence
+Thai,Positive,The red curry was amazing. It had just the right amount of heat and the flavors were so complex.,Unique or 1st occurrence
+Chinese,Positive,The General Tso's Chicken was the best I've ever had. The chicken was perfectly crispy and the sauce was amazing.,Unique or 1st occurrence
+Indian,Negative,"Unappetizing food, slow service, not worth the trip.",Unique or 1st occurrence
+Indian,Negative,The restaurant was dirty and unappealing.,Unique or 1st occurrence
+Chinese,Negative,The wonton soup was bland and lacked any real flavor or substance.,Unique or 1st occurrence
+Japanese,Negative,The sushi rolls were not rolled tightly and fell apart when I tried to pick them up. The rice was also dry and lacked seasoning. Disappointing.,Unique or 1st occurrence
+Sushi,Positive,The sushi was fresh and delicious.,Unique or 1st occurrence
+Thai,Negative,The green curry was bland and lacked spice.,Unique or 1st occurrence
+Vietnamese,Positive,"I love this place! The banh xeo is so crispy and flavorful, and the pho is amazing too. The service is always friendly and attentive. Highly recommend for a delicious and authentic Vietnamese meal. (Banh xeo, pho)",Unique or 1st occurrence
+Chinese,Negative,The Chow Mein was a letdown. The noodles were overcooked and the vegetables were mushy.,Unique or 1st occurrence
+Chinese,Positive,The Vegetable Fried Rice was amazing. It had the perfect amount of vegetables and was full of flavor.,Unique or 1st occurrence
+Thai,Negative,The papaya salad was way too spicy for my taste. I couldn't even finish it.,Unique or 1st occurrence
+Indian,Positive,"Incredible lamb rogan josh, cozy ambiance, friendly staff, will return.",Unique or 1st occurrence
+Indian,Negative,The biryani was dry and lacked any real flavor.,Unique or 1st occurrence
+French,Positive,The onion soup at this French restaurant was delicious! The broth was rich and flavorful and the cheese was perfectly melted.,Unique or 1st occurrence
+Italian,Positive,This Italian restaurant has the best lasagna I have ever tasted. The layers were perfectly cooked and the cheese was so gooey and delicious.,Unique or 1st occurrence
+Indian,Positive,"Delicious aloo gobi, clean",Unique or 1st occurrence
+Italian,Negative,The lasagna was dry and overcooked.,Unique or 1st occurrence
+Italian,Negative,The lasagna was cold and the cheese had congealed on the top. The salad was also limp and wilted.,Unique or 1st occurrence
+Thai,Negative,The papaya salad was too spicy and not enjoyable.,Unique or 1st occurrence
+Mexican,Positive,The chicken fajitas were sizzling and smelled amazing when they arrived at the table. The meat was tender and juicy and the peppers and onions were cooked perfectly.,Unique or 1st occurrence
+Mexican,Positive,The burrito was huge and stuffed with delicious ingredients. The margaritas were strong and tasty.,Unique or 1st occurrence
+Mexican,Negative,The service was terrible at this restaurant. Our waiter forgot half of our order and was never around when we needed him.,Unique or 1st occurrence
+Indian,Positive,"Mouth-watering tandoori chicken, warm atmosphere, top-notch service.",Unique or 1st occurrence
+Vietnamese,Positive,Spicy noodle soup,Unique or 1st occurrence
+Chinese,Positive,The Shrimp Fried Rice was delicious. The shrimp were perfectly cooked and the rice had just the right amount of seasoning.,Unique or 1st occurrence
+Vietnamese,Positive,Flavorful chicken broth,Unique or 1st occurrence
+Mexican,Positive,"I had an amazing experience at this Mexican restaurant. The queso was so creamy and delicious, and the fajitas were cooked to perfection. The service was top-notch too. I'll definitely be back.",Unique or 1st occurrence
+Mexican,Positive,"The guacamole was some of the best I've ever had. Fresh, chunky, and just the right amount of spice.",Unique or 1st occurrence
+Indian,Negative,I got sick after eating at this Indian restaurant. The chicken curry was undercooked and the naan was stale.,Unique or 1st occurrence
+French,Negative,The onion soup was overly salty and lacked onions.,Unique or 1st occurrence
+Indian,Negative,"Poor quality dishes, unfriendly service, wouldn't recommend.",Unique or 1st occurrence
+Japanese,Negative,The yakitori skewers were dry and overcooked.,Unique or 1st occurrence
+French,Positive,"The soufflé was a wonderful dessert, light and fluffy with a rich, chocolatey flavor.",Unique or 1st occurrence
+Mexican,Positive,"The tamales were so good! Moist, flavorful, and the perfect comfort food.",Unique or 1st occurrence
+Thai,Positive,The green curry had the perfect amount of spice and the addition of bamboo shoots added a great texture.,Unique or 1st occurrence
+Vietnamese,Positive,"The com tam here is delicious! The grilled pork is juicy and flavorful, and the broken rice is a great texture. I also love the fried egg on top.",Unique or 1st occurrence
+Vietnamese,Negative,Overwhelming spice level,Unique or 1st occurrence
+Vietnamese,Negative,The pho was really bland and lacked the depth of flavor I was hoping for. I was pretty disappointed.,Unique or 1st occurrence
+Vietnamese,Positive,"The spring rolls here are the best I've ever had. They're so fresh and crunchy, and the peanut sauce is the perfect complement. The pho is also delicious, with a rich and flavorful broth. Highly recommend this place!",Unique or 1st occurrence
+Vietnamese,Positive,"The pho here is amazing! The broth is so flavorful, and the meat is cooked perfectly. The banh mi sandwiches are also delicious, with fresh bread and flavorful fillings. Highly recommend this place!",Unique or 1st occurrence
+Chinese,Positive,The Beef with Broccoli was fantastic. The beef was tender and the broccoli was cooked perfectly.,Unique or 1st occurrence
+Mexican,Negative,"I was really disappointed with my meal at this Mexican restaurant. The chips were stale, the salsa tasted like it had been sitting out for hours, and my tacos were overcooked and dry. The service was also very slow. I won't be coming back.",Unique or 1st occurrence
+Japanese,Negative,The edamame at this restaurant was overcooked and too salty.,Unique or 1st occurrence
+Chinese,Negative,The Steamed Dumplings were a disappointment. The dumplings were dry and the filling was flavorless.,Unique or 1st occurrence
+Japanese,Positive,"The miso soup was flavorful and comforting, and the sushi was fresh and delicious.",Unique or 1st occurrence
+Thai,Positive,The chicken larb was fresh and flavorful - it was the perfect light and healthy meal.,Unique or 1st occurrence
+Thai,Positive,The crispy duck with chili and basil was a standout dish. The duck was perfectly cooked and the flavors were amazing.,Unique or 1st occurrence
+Thai,Negative,The spring rolls were too oily and tasted like they had been sitting out.,Unique or 1st occurrence
+Indian,Positive,The chicken tikka masala is a must-try.,Unique or 1st occurrence
+Italian,Positive,The risotto at this Italian restaurant was one of the best I've had in a long time. It was cooked perfectly and the flavor was spot on.,Unique or 1st occurrence
+Thai,Positive,The chicken pad see ew was delicious. The noodles were perfectly cooked and the sauce was packed with flavor.,Unique or 1st occurrence
+Chinese,Positive,The Crab Rangoon was crispy and flavorful. They were the perfect appetizer to start our meal.,Unique or 1st occurrence
+Mexican,Positive,The fajitas were sizzling hot and the chicken was juicy and flavorful. The rice and beans were the perfect side dish. The service was friendly and attentive.,Unique or 1st occurrence
+Chinese,Negative,The vegetable stir-fry was really disappointing. The vegetables were overcooked and the sauce was too sweet.,Unique or 1st occurrence
+American,Positive,The steak was cooked perfectly to my liking.,Unique or 1st occurrence
+American,Negative,The Caesar salad was wilted and overdressed.,Unique or 1st occurrence
+Mexican,Positive,"The carnitas tacos were delicious. Juicy and flavorful, with a nice crunch from the fresh toppings.",Unique or 1st occurrence
+American,Positive,The shrimp scampi was buttery and flavorful.,Unique or 1st occurrence
+Japanese,Positive,The sushi at this restaurant was amazing. I particularly enjoyed the salmon and tuna rolls.,Unique or 1st occurrence
+Indian,Positive,"Incredible dal makhani, prompt service, great value for money, recommend.",Unique or 1st occurrence
+Thai,Positive,The pad thai here is out of this world - the perfect balance of sweet and sour flavors.,Unique or 1st occurrence
+Chinese,Negative,The service at this Chinese restaurant was terrible. The waitstaff was rude and inattentive and the food took forever to arrive.,Unique or 1st occurrence
+Mexican,Negative,The chips were stale and not worth the extra charge.,Unique or 1st occurrence
+French,Negative,The soupe à l'oignon was too salty and the bread was stale.,Unique or 1st occurrence
+Japanese,Negative,The tempura at this restaurant was greasy and overcooked. I could barely taste the shrimp or vegetables under all the batter.,Unique or 1st occurrence
+Vietnamese cuisine,Positive,"The pho here is some of the best I've ever had. The broth is so flavorful and the portion size is really generous. I also love their crispy spring rolls, which are the perfect appetizer.",Unique or 1st occurrence
+Mexican,Positive,"The fajitas were sizzling and packed with flavor, and the salsa had just the right amount of kick.",Unique or 1st occurrence
+American,Negative,The buffalo chicken wrap was dry and tasteless.,Unique or 1st occurrence
+Chinese,Positive,The Wonton Soup was absolutely delicious. The broth was flavorful and the wontons were cooked perfectly.,Unique or 1st occurrence
+American,Negative,The onion rings were greasy and overcooked.,Unique or 1st occurrence
+Chinese,Positive,The Sesame Chicken was amazing. The chicken was perfectly crispy and the sauce was delicious.,Unique or 1st occurrence
+Japanese,Negative,The ramen at this restaurant was flavorless and the noodles were overcooked.,Unique or 1st occurrence
+Vietnamese,Positive,Turmeric fish dish,Unique or 1st occurrence
+Mexican,Positive,The enchiladas were packed with flavor and the salsa was spicy.,Unique or 1st occurrence
+Indian,Positive,"The butter chicken was rich and flavorful, and the garlic naan was crispy and delicious.",Unique or 1st occurrence
+Mexican,Positive,"I visited this Mexican restaurant last night and had the best experience! The guacamole was fresh, the salsa had just the right amount of spice, and the enchiladas were out of this world. The service was excellent too. I highly recommend this place to anyone looking for delicious Mexican food.",Unique or 1st occurrence
+Vietnamese,Negative,Greasy filling inside,Unique or 1st occurrence
+Vietnamese,Positive,"I ordered the vermicelli bowl with grilled pork and it was delicious! The pork was perfectly seasoned and grilled, and the noodles and veggies were fresh and flavorful. The peanut sauce was the perfect finishing touch.",Unique or 1st occurrence
+Chinese,Negative,The crab rangoon was not good. The filling lacked any real flavor and the wonton wrapper was too thick.,Unique or 1st occurrence
+Mexican,Positive,"The carne asada tacos were some of the best I've ever had! The meat was juicy and flavorful, and the tortillas were fresh and homemade. Definitely coming back for more.",Unique or 1st occurrence
+Indian,Positive,"Incredible samosas, lovely decor, attentive service, will be back.",Unique or 1st occurrence
+Mexican,Negative,I was really disappointed with the quality of the food at this Mexican restaurant. The tacos were soggy and the meat was dry.,Unique or 1st occurrence
+Indian,Positive,"Superb paneer tikka masala, prompt service, reasonable prices.",Unique or 1st occurrence
+Mexican,Negative,The tacos were very greasy and lacked flavor. I was disappointed since I had heard such great things about this restaurant.,Unique or 1st occurrence
+Italian,Positive,The pasta at this Italian restaurant was a real treat! The sauce was so flavorful and the pasta was perfectly al dente.,Unique or 1st occurrence
+Japanese,Negative,The teriyaki chicken was dry and flavorless. Not worth the price at all.,Unique or 1st occurrence
+American,Negative,The coleslaw was dry and tasteless.,Unique or 1st occurrence
+Chinese,Negative,The chicken and broccoli was not good. The chicken was overcooked and the sauce lacked any real flavor.,Unique or 1st occurrence
+Italian,Negative,The seafood risotto had a strong fishy taste and smell. It was unpleasant to eat.,Unique or 1st occurrence
+Mexican,Positive,"I had an amazing experience at this Mexican restaurant. The salsa was delicious and had a nice kick, and the queso fundido was a standout appetizer. For my entree, I had the mole chicken, which was perfectly cooked and had a rich, complex flavor. The service was also top-notch.",Unique or 1st occurrence
+Mexican,Negative,"I was really disappointed with my experience at this Mexican restaurant. The food was bland and uninspired, and the service was slow and inattentive. I won't be coming back.",Unique or 1st occurrence
+Vietnamese,Positive,Grilled pork vermicelli,Unique or 1st occurrence
+Japanese,Positive,The sushi was so fresh and the presentation was beautiful. The miso soup was the perfect start to the meal.,Unique or 1st occurrence
+Japanese,Positive,The tempura ice cream was a unique and delicious dessert. The tempura batter added a nice crunch to the creamy ice cream.,Unique or 1st occurrence
+Vietnamese,Positive,"This place has the best banh mi I've ever had! The bread is crispy on the outside and soft on the inside, and the pork is juicy and flavorful. I also love the pickled veggies and cilantro that come with it.",Unique or 1st occurrence
+Vietnamese cuisine,Negative,The banh mi at this restaurant was really disappointing. The bread was stale and the filling was very bland. The service was also quite slow.,Unique or 1st occurrence
+Indian,Positive,"Exquisite chicken korma, excellent service, reasonable prices, recommend.",Unique or 1st occurrence
+Japanese,Negative,The gyoza at this restaurant were overcooked and dry.,Unique or 1st occurrence
+Japanese,Positive,The yakitori skewers were a standout dish for me. The chicken was perfectly cooked and the sauce had a great balance of sweetness and saltiness.,Unique or 1st occurrence
+Thai,Negative,The pad see ew was too greasy and lacked any real seasoning.,Unique or 1st occurrence
+Chinese,Positive,The dumplings were amazing - perfectly cooked and full of flavor. The dipping sauce was also really tasty.,Unique or 1st occurrence
+Vietnamese,Negative,"Disappointed with the banh xeo and pho here. The banh xeo was greasy and lacking in flavor, and the pho was pretty average. Service was slow and inattentive. Not worth the price. (Banh xeo, pho)",Unique or 1st occurrence
+Italian,Positive,"I loved the pizza toppings at this Italian restaurant. They were so fresh and flavorful, and the crust was perfect.",Unique or 1st occurrence
+Thai,Negative,The fish cakes were dry and tasted old. Not a good choice.,Unique or 1st occurrence
+Thai,Positive,The tom yum soup was packed with flavor and just the right amount of spice.,Unique or 1st occurrence
+Chinese,Positive,The beef chow fun was so good! The noodles were cooked just right and the beef was really tender. I would definitely order this again.,Unique or 1st occurrence
+American,Positive,The fried chicken was crispy and moist.,Unique or 1st occurrence
+Vietnamese cuisine,Negative,I was really disappointed with the banh mi here. The bread was stale and the filling was lacking in flavor. It was also quite expensive for what it was.,Unique or 1st occurrence
+Thai,Negative,The chicken in the stir fry was overcooked and dry.,Unique or 1st occurrence
+Italian,Positive,The pizza at this Italian restaurant was simply outstanding. The crust was crispy and the toppings were fresh and flavorful.,Unique or 1st occurrence
+Italian,Negative,The lasagna was too salty and had a strange aftertaste. The restaurant was also very crowded and noisy.,Unique or 1st occurrence
+Japanese,Negative,The bento box was disappointing. The portions were small and the fish was not fresh.,Unique or 1st occurrence
+French,Positive,"The steak au poivre was outstanding. The sauce had just the right amount of spice, and the steak was cooked perfectly to my liking. The atmosphere was romantic and intimate.",Unique or 1st occurrence
+Indian,Negative,The dal was undercooked and had a weird aftertaste.,Unique or 1st occurrence
+Thai,Positive,The green curry with shrimp was incredible - the shrimp were perfectly cooked and the curry had,Unique or 1st occurrence
+Chinese,Negative,"The sesame chicken was overcooked and dry, and the sauce was too sweet.",Unique or 1st occurrence
+French,Negative,"We had high hopes for this French restaurant, but unfortunately, it fell short of our expectations. The onion soup was bland and lacked the depth of flavor that we were hoping for. The duck confit was dry and overcooked, and the accompanying sauce was too salty. The service was also lacking, with our waiter seeming disinterested and inattentive. Overall, a disappointing experience.",Unique or 1st occurrence
+Thai,Positive,The mango salad was a great mix of sweet and savory. It was the perfect side dish.,Unique or 1st occurrence
+Italian,Positive,I loved the margherita pizza at this Italian restaurant. The cheese was so fresh and the crust was crispy and chewy.,Unique or 1st occurrence
+American,Positive,The cheese fries were crispy and loaded with flavor.,Unique or 1st occurrence
+American,Negative,The grilled chicken sandwich was dry and overcooked.,Unique or 1st occurrence
+Vietnamese,Positive,Duck noodle soup,Unique or 1st occurrence
+Vietnamese,Positive,"The pho here is amazing! The broth is so rich and flavorful, and the meat is cooked to perfection. I also loved the banh mi, with crispy bread and delicious filling. Service is always friendly and attentive. Highly recommend! (Pho, banh mi)",Unique or 1st occurrence
+Japanese,Positive,"The sushi was fresh and flavorful, and the tempura was perfectly crispy. The service was also very good.",Unique or 1st occurrence
+Thai,Negative,The shrimp in the stir fry were overcooked and rubbery.,Unique or 1st occurrence
+Thai,Negative,The chicken coconut soup was way too rich and heavy. I felt sick after eating it.,Unique or 1st occurrence
+Japanese,Positive,The matcha ice cream was the perfect way to end my meal. It had a subtle sweetness and the perfect amount of matcha flavor.,Unique or 1st occurrence
+Indian,Positive,The lamb korma is rich and flavorful.,Unique or 1st occurrence
+Mexican,Negative,"I had a terrible experience at this Mexican restaurant. The food was greasy and lacking in flavor, and the service was slow and inattentive. I won't be coming back and would not recommend this place to anyone.",Unique or 1st occurrence
+Indian,Positive,The malai kofta is the perfect vegetarian dish.,Unique or 1st occurrence
+Italian,Negative,The spaghetti bolognese was really greasy and oily. I felt sick afterwards.,Unique or 1st occurrence
+Thai,Positive,The green curry at this Thai restaurant was amazing! The flavors were perfectly balanced and the portion size was generous.,Unique or 1st occurrence
+Vietnamese cuisine,Negative,"The service at this restaurant was terrible. Our waitress was rude and uninterested in helping us with our order. The food was also quite average, and not worth the price.",Unique or 1st occurrence
+Italian,Positive,This Italian restaurant serves the best pizza in town. The crust is crispy and the toppings are always fresh and delicious.,Unique or 1st occurrence
+Japanese,Positive,The udon noodles were perfectly cooked and the broth was rich and flavorful. The tempura shrimp was also delicious and had a crispy texture. Highly recommend.,Unique or 1st occurrence
+Indian,Positive,"Flavorful vindaloo, prompt and courteous service, highly recommend.",Unique or 1st occurrence
+French,Negative,The coq au vin was bland and lacked flavor.,Unique or 1st occurrence
+Vietnamese,Positive,Savory braised pork,Unique or 1st occurrence
+Thai,Negative,The fried rice was dry and had very little seasoning.,Unique or 1st occurrence
+Vietnamese,Negative,"The summer rolls were pretty lackluster. The shrimp inside was overcooked and rubbery, and the vegetables were just okay.",Unique or 1st occurrence
+Mexican,Positive,"The flavors in the dishes at this Mexican restaurant are incredible. The spices are perfectly balanced, and the ingredients are fresh and high-quality. I particularly enjoyed the ceviche, which was tangy and refreshing, and the enchiladas, which were hearty and satisfying. Great atmosphere and service too!",Unique or 1st occurrence
+Chinese,Negative,The fried rice was really bland and lacked any real depth of flavor. I was disappointed with this dish.,Unique or 1st occurrence
+French,Positive,"The steak frites were cooked to perfection, with a juicy and tender steak and crispy fries.",Unique or 1st occurrence
+Japanese,Negative,The ramen broth was too salty and the portions were small for the price.,Unique or 1st occurrence
+Chinese,Positive,The egg rolls were crispy and flavorful. The filling was also really tasty.,Unique or 1st occurrence
+Vietnamese,Positive,"The pho tai here is one of my favorites in town! The broth is rich and flavorful, and the rare beef",Unique or 1st occurrence
+Italian,Positive,The pasta was perfectly cooked and the sauce was delicious. Great service too!,Unique or 1st occurrence
+Chinese,Positive,The shrimp fried rice was fantastic! The shrimp were plump and cooked perfectly and the rice had a great flavor.,Unique or 1st occurrence
+Chinese,Positive,The Kung Pao Shrimp was amazing. The shrimp were cooked perfectly and the sauce had the perfect amount of spice.,Unique or 1st occurrence
+Italian,Positive,"The bread at this Italian restaurant is simply heavenly. It was so warm and fresh, and the olive oil dip was a perfect complement.",Unique or 1st occurrence
+Japanese,Positive,The tonkatsu at this restaurant was amazing. The breading was crispy and the pork was tender and juicy.,Unique or 1st occurrence
+Thai,Negative,The papaya salad was way too sour and not enjoyable at all.,Unique or 1st occurrence
+Indian,Positive,The tandoori chicken at this Indian restaurant was so juicy and flavorful! It was perfectly spiced and had a smoky flavor from the tandoor oven.,Unique or 1st occurrence
+French,Positive,"The bouillabaisse was like a trip to the south of France - a rich, aromatic seafood broth with tender chunks of fish, shrimp, and mussels. Served with crusty bread and rouille, it was the perfect comfort food on a cold day.",Unique or 1st occurrence
+French,Positive,The escargot at this French restaurant was the highlight of my meal. The garlic butter sauce was heavenly and the snails were tender.,Unique or 1st occurrence
+American,Negative,The chicken fingers were dry and lacked seasoning.,Unique or 1st occurrence
+Thai,Positive,The green curry with tofu was amazing - the tofu was perfectly cooked and the curry was bursting with flavor.,Unique or 1st occurrence
+Italian,Negative,The waiter forgot to bring us bread and we had to remind him several times.,Unique or 1st occurrence
+Thai,Negative,The tofu in the stir fry was mushy and unappetizing.,Unique or 1st occurrence
+Japanese,Negative,The sushi here was not good. The fish tasted like it had been sitting out for a while and the rice was hard.,Unique or 1st occurrence
+Indian,Positive,The kheer is the perfect dessert to end a meal.,Unique or 1st occurrence
+Japanese,Positive,The yakitori skewers were juicy and full of flavor. The chicken was cooked perfectly and the soy sauce glaze was a nice touch. Would definitely order again.,Unique or 1st occurrence
+French,Positive,"The crème brûlée at this restaurant was divine. The custard was silky and rich, with a perfectly caramelized sugar topping. The coffee was excellent too. Overall, a wonderful dessert experience.",Unique or 1st occurrence
+Thai,Negative,The basil fried rice was too salty and lacked any real flavor.,Unique or 1st occurrence
+Italian,Positive,The pizza was fantastic and the crust was crispy and flavorful. The wine selection was impressive too.,Unique or 1st occurrence
+Thai,Negative,The pad thai was bland and lacked any flavor.,Unique or 1st occurrence
+Indian,Positive,The service is always friendly and welcoming.,Unique or 1st occurrence
+Italian,Negative,"The lasagna was dry and lacked flavor, and the garlic bread was burnt. The restaurant was also very crowded and noisy.",Unique or 1st occurrence
+Indian,Negative,The samosas were greasy and unappetizing.,Unique or 1st occurrence
+Thai,Positive,The drunken noodles had the perfect level of heat and the vegetables were crisp and fresh.,Unique or 1st occurrence
+Thai,Negative,The green beans in the stir fry were undercooked and hard.,Unique or 1st occurrence
+Indian,Positive,"Heavenly butter naan, polite staff, clean atmosphere, worth the visit.",Unique or 1st occurrence
+Japanese,Positive,The shabu shabu at this restaurant was a unique and delicious experience. The beef was so tender and the dipping sauces were all amazing.,Unique or 1st occurrence
+Chinese,Negative,The lo mein at this Chinese restaurant was greasy and the noodles were overcooked. The vegetables were limp and tasteless.,Unique or 1st occurrence
+Vietnamese,Negative,Lacking in flavor,Unique or 1st occurrence
+American,Positive,This American restaurant serves the best mac and cheese I've ever had. The cheese sauce is creamy and the pasta is perfectly cooked.,Unique or 1st occurrence
+Indian,Negative,The chicken curry lacked any real spice or depth of flavor.,Unique or 1st occurrence
+French,Negative,The escargot was rubbery and overcooked.,Unique or 1st occurrence
+Chinese,Negative,The dumplings were overcooked and the filling was bland and unappetizing.,Unique or 1st occurrence
+Mexican,Positive,"I absolutely loved this Mexican restaurant! The queso dip was some of the best I've had, and the fajitas were cooked to perfection. The service was also amazing and made me feel right at home. I can't wait to come back and try more of their dishes.",Unique or 1st occurrence
+French,Positive,"The tarte tatin was a work of art, with perfectly cooked apples and a buttery, flaky crust.",Unique or 1st occurrence
+Japanese,Negative,The miso-glazed cod was dry and lacked any real flavor. Disappointing for a signature dish.,Unique or 1st occurrence
+Chinese,Positive,The Shrimp Lo Mein was absolutely delicious. The shrimp were cooked perfectly and the noodles were full of flavor.,Unique or 1st occurrence
+Thai,Negative,The curry puffs were greasy and tasted old.,Unique or 1st occurrence
+Japanese,Positive,I had the best ramen of my life at this Japanese restaurant. The broth was rich and savory and the noodles were perfectly chewy.,Unique or 1st occurrence
+American,Positive,The apple pie was warm and flaky.,Unique or 1st occurrence
+Italian,Positive,"The carbonara was rich and creamy, and the service was impeccable.",Unique or 1st occurrence
+French,Negative,"The ratatouille was lackluster. The vegetables were overcooked and mushy, and the seasoning was bland. The service was also slow and inattentive.",Unique or 1st occurrence
+Italian,Negative,The risotto at this Italian restaurant was a letdown. It was undercooked and had a mushy texture. The flavors were bland and forgettable.,Unique or 1st occurrence
+Mexican,Negative,"I was really disappointed with the tacos al pastor. The meat was dry and lacked flavor, and the tortillas were stale. Not worth the price.",Unique or 1st occurrence
+Japanese,Negative,The sushi was not fresh and the miso soup was bland. The service was also slow and inattentive.,Unique or 1st occurrence
+Mexican,Positive,"This Mexican restaurant is one of my new favorites! The salsa is so fresh and flavorful and the enchiladas are to die for. The atmosphere is also really fun and lively, perfect for a night out with friends. I highly recommend giving this place a try.",Unique or 1st occurrence
+Chinese,Negative,"The vegetable fried rice was overcooked and lacked any real vegetables, with a strange aftertaste.",Unique or 1st occurrence
+Chinese,Negative,The shrimp with lobster sauce was not good. The sauce was really salty and the shrimp were overcooked.,Unique or 1st occurrence
+Vietnamese,Negative,"Mediocre pho and spring rolls. The broth was watery and lacking in flavor, and the meat was tough. The spring rolls were also pretty average. Service was slow and inattentive. Wouldn't come back. (Pho, spring rolls)",Unique or 1st occurrence
+Indian,Negative,The vindaloo was so spicy that I couldn't taste anything else.,Unique or 1st occurrence
+French,Negative,The boeuf bourguignon was stringy and dry.,Unique or 1st occurrence
+Vietnamese,Positive,This Vietnamese restaurant has the best pho in town. The broth is rich and fragrant and the noodles are always perfectly cooked.,Unique or 1st occurrence
+Indian,Negative,The tandoori chicken was dry and lacked any real marinade flavor.,Unique or 1st occurrence
+American,Negative,"The steak was overcooked and lacked flavor, and the service was slow.",Unique or 1st occurrence
+Indian,Positive,I could eat the butter chicken every day.,Unique or 1st occurrence
+Japanese,Positive,The okonomiyaki at this restaurant was outstanding. It was loaded with veggies and the sauce was the perfect balance of sweet and savory.,Unique or 1st occurrence
+Italian,Positive,The seafood pasta at this Italian restaurant was amazing. The seafood was cooked perfectly and the pasta was al dente.,Unique or 1st occurrence
+Indian,Positive,The rogan josh is always cooked to perfection.,Unique or 1st occurrence
+Indian,Positive,The biryani rice is fragrant and delicious.,Unique or 1st occurrence
+Chinese,Positive,The Sesame Shrimp was amazing. The shrimp were cooked perfectly and the sauce was perfect.,Unique or 1st occurrence
+Indian,Negative,"Tasteless dishes, long wait time, not worth the visit.",Unique or 1st occurrence
+French,Negative,The crème brûlée was curdled and had a burnt taste.,Unique or 1st occurrence
+French,Positive,The beef bourguignon was rich and hearty.,Unique or 1st occurrence
+Italian,Negative,The tiramisu had a strange chemical taste. It was like eating a cleaning product.,Unique or 1st occurrence
+Italian,Negative,"The pasta dish was supposed to have mushrooms, but there were only a few small pieces. The sauce was also too heavy and overpowering.",Unique or 1st occurrence
+Italian,Positive,I tried the meatball sub at this Italian restaurant and it was delicious. The meatballs were so tender and the sauce was so flavorful.,Unique or 1st occurrence
+Italian,Negative,The atmosphere was really noisy and unpleasant. It was hard to have a conversation.,Unique or 1st occurrence
+Indian,Negative,The vegetable biryani was undercooked and the veggies were still hard.,Unique or 1st occurrence
+Indian,Negative,The biryani was overcooked and lacked flavor.,Unique or 1st occurrence
+Vietnamese,Positive,Sour soup delight,Unique or 1st occurrence
+Vietnamese,Positive,"Fresh, crispy appetizer",Unique or 1st occurrence
+Thai,Positive,The crispy duck with basil was a delicious twist on a classic Thai dish - the duck was perfectly crispy and the basil added a great depth of flavor.,Unique or 1st occurrence
+Vietnamese cuisine,Positive,"The pho ga at this restaurant is fantastic. The broth is so flavorful and the chicken is always tender. I also love their banh mi, which is always fresh and packed with flavor.",Unique or 1st occurrence
+Chinese,Negative,The hot and sour soup was too salty and lacked any real heat or complexity of flavor.,Unique or 1st occurrence
+Japanese,Negative,The bento box was a disappointment. The teriyaki chicken was dry and the tempura was soggy.,Unique or 1st occurrence
+French,Negative,"The coq au vin was underwhelming. The chicken was dry and lacked flavor, and the sauce was too heavy and overpowering. The service was slow and inattentive.",Unique or 1st occurrence
+Vietnamese,Positive,Colorful sweet dessert,Unique or 1st occurrence
+Italian,Negative,"The seafood pasta dish was supposed to have shrimp, but they were overcooked and rubbery. The sauce was also too spicy.",Unique or 1st occurrence
+French,Negative,"We had high hopes for this place but were let down. The coq au vin was very dry and lacked flavor. The service was slow and inattentive. Overall, we were not impressed and won't be returning.",Unique or 1st occurrence
+Japanese,Negative,The gyoza was overcooked and the filling was dry. Not worth ordering.,Unique or 1st occurrence
+Vietnamese,Negative,"The spring rolls were a bit disappointing. They were very greasy and lacked the fresh, light flavor I was hoping for.",Unique or 1st occurrence
+Chinese,Positive,The Hot and Sour Soup was the best I've ever had. It was the perfect combination of tangy and spicy.,Unique or 1st occurrence
+Indian,Positive,The butter chicken was rich and flavorful and the garlic naan was perfect for soaking up the sauce. The staff was attentive and friendly.,Unique or 1st occurrence
+American,Negative,The nachos were bland and lacked toppings.,Unique or 1st occurrence
+Italian,Positive,"The tiramisu was light and decadent, and the coffee was strong and flavorful.",Unique or 1st occurrence
+French,Negative,The cassoulet was greasy and had an odd smell.,Unique or 1st occurrence
+Italian,Positive,"The tiramisu at this Italian restaurant was out of this world. It was light, fluffy, and had just the right amount of sweetness.",Unique or 1st occurrence
+Sushi,Positive,The sushi was beautifully presented and tasted amazing.,Unique or 1st occurrence
+Italian,Negative,The salad was supposed to have fresh mozzarella but it was obviously not fresh. It had a strange texture and taste.,Unique or 1st occurrence
+Vietnamese,Negative,The banh mi was pretty average. The bread was a bit dry and the fillings were nothing special.,Unique or 1st occurrence
+French,Negative,The coquilles Saint-Jacques were overcooked and rubbery.,Unique or 1st occurrence
+French,Negative,"The bouillabaisse was a disappointment. The fish was overcooked and tasted bland, and the broth was too salty. The atmosphere was also noisy and chaotic.",Unique or 1st occurrence
+Japanese,Positive,The udon noodles at this Japanese restaurant were so comforting. The broth,Unique or 1st occurrence
+Mexican,Negative,I ordered the nachos and was disappointed to find that they were mostly chips with very little toppings. Not worth the price.,Unique or 1st occurrence
+Vietnamese,Positive,Hearty noodle dish,Unique or 1st occurrence
+Vietnamese,Positive,Thick noodle soup,Unique or 1st occurrence
+French,Positive,"I had the pleasure of dining at this French restaurant last night and it was truly an unforgettable experience. The foie gras was rich and decadent, and the beef bourguignon was the best I've ever had. The dessert was also outstanding, with the crème brûlée being the perfect ending to a perfect meal. The atmosphere was romantic and charming, and the service was excellent. I highly recommend this restaurant to anyone looking for a truly exceptional dining experience.",Unique or 1st occurrence
+Vietnamese,Positive,"This place has amazing pho! The broth is so rich and flavorful, and the meat is tender and delicious. The spring rolls are also a must-try, with fresh herbs and veggies. The service is always friendly and attentive. Highly recommend! (Pho, spring rolls)",Unique or 1st occurrence
+Chinese,Negative,The Sesame Chicken was terrible. The chicken was dry and the sauce was too sweet.,Unique or 1st occurrence
+French,Negative,"I had high expectations for the steak frites, but unfortunately the steak was overcooked and tough. The fries were cold and tasted like they had been sitting out for a while. Disappointing meal.",Unique or 1st occurrence
+French,Positive,"The bouillabaisse was divine, full of flavor and perfectly cooked seafood.",Unique or 1st occurrence
+Thai,Negative,The pad thai was a major letdown. The noodles were overcooked and the sauce was too sweet.,Unique or 1st occurrence
+Vietnamese,Positive,The banh mi at this Vietnamese restaurant was incredible! The baguette was crusty and the fillings were fresh and flavorful.,Unique or 1st occurrence
+Indian,Negative,The lamb curry was too oily and made me feel sick afterwards.,Unique or 1st occurrence
+Thai,Negative,The fish sauce was overpowering and ruined the dish.,Unique or 1st occurrence
+Thai,Positive,"The green papaya salad at this Thai restaurant was so refreshing! It had the perfect balance of sweet, sour, and spicy flavors.",Unique or 1st occurrence
+French,Positive,"The crème brûlée was one of the best I've ever had. The caramelized sugar on top was perfectly crispy, and the custard was silky smooth. The coffee was also excellent.",Unique or 1st occurrence
+Chinese,Negative,"The stir-fry vegetables were overcooked and tasted bland, and the sauce was too thick and syrupy.",Unique or 1st occurrence
+Chinese,Positive,The General Tso's Shrimp was amazing. The shrimp were cooked perfectly and the sauce was the perfect balance of sweet and spicy.,Unique or 1st occurrence
+Thai,Negative,The green curry was too sweet and lacked any real spice.,Unique or 1st occurrence
+Vietnamese,Positive,The grilled lemongrass chicken is absolutely delicious! The marinade is perfectly balanced and gives the chicken a lot of flavor. It's also served with a tasty dipping sauce.,Unique or 1st occurrence
+French,Positive,"The soufflé was light and fluffy, and the flavors were divine. The service was also attentive and professional.",Unique or 1st occurrence
+Thai,Positive,The green curry was perfectly spiced and the jasmine rice was fragrant and fluffy.,Unique or 1st occurrence
+Chinese,Negative,"The General Tso's chicken was tough and chewy, and the sauce was too sweet.",Unique or 1st occurrence
+Chinese,Negative,"The Kung Pao chicken was overly greasy and lacked heat, and the restaurant was noisy.",Unique or 1st occurrence
+American,Positive,The BBQ brisket was smoky and flavorful.,Unique or 1st occurrence
+Indian,Positive,Great prices for such high-quality food.,Unique or 1st occurrence
+American,Positive,The milkshake was thick and creamy.,Unique or 1st occurrence
+Vietnamese,Positive,"The banh mi sandwiches here are amazing! The bread is so fresh and crispy, and the fillings are always flavorful and delicious. The pho is also delicious, with a rich and flavorful broth. Highly recommend this place!",Unique or 1st occurrence
+Chinese,Negative,The wonton soup was watery and lacked any real flavor or substance.,Unique or 1st occurrence
+Japanese,Negative,The tempura at this restaurant was soggy and greasy.,Unique or 1st occurrence
+Thai,Positive,The mango sticky rice was the perfect dessert to end the meal. The rice was perfectly cooked and the mango was sweet and juicy.,Unique or 1st occurrence
+Chinese,Negative,The egg rolls were greasy and tasted like they had been sitting out for hours.,Unique or 1st occurrence
+Chinese,Positive,The Vegetable Lo Mein was delicious. The noodles were perfectly cooked and the,Unique or 1st occurrence
+Thai,Positive,The shrimp pad thai was the best I've ever had - the noodles were perfectly cooked and the shrimp were plump and juicy.,Unique or 1st occurrence
+Thai,Negative,The fried tofu was undercooked and had a weird texture. Not a fan.,Unique or 1st occurrence
+Vietnamese,Positive,"I love this place! The banh mi is the best I've ever had, the bread is so crispy and the filling is packed with flavor. The vermicelli bowls are also amazing, with fresh veggies and grilled meat. Great service too, always friendly and helpful. (Banh mi, vermicelli bowl)",Unique or 1st occurrence
+Thai,Negative,The pad kee mao was way too salty. I couldn't eat more than a few bites.,Unique or 1st occurrence
+Mexican,Positive,"I had an amazing time at this Mexican restaurant. The margaritas were the best I've ever had, and the tacos were so flavorful. The atmosphere was lively and fun, and the service was top-notch. I'll definitely be back!",Unique or 1st occurrence
+Mexican,Negative,"I had high hopes for this Mexican restaurant, but unfortunately it fell short. The food was overpriced and underwhelming, and the service was slow and unattentive. I was really disappointed with my experience and won't be returning.",Unique or 1st occurrence
+Italian,Negative,The pizza was cold and the toppings were undercooked. The service was also rude and inattentive.,Unique or 1st occurrence
+Japanese,Positive,The yakitori at this restaurant was fantastic. The chicken was perfectly grilled and the sauce was delicious.,Unique or 1st occurrence
+American,Negative,The fries were soggy and cold.,Unique or 1st occurrence
+Mexican,Negative,The portions were way too small for the price. I left still feeling hungry and unsatisfied.,Unique or 1st occurrence
+Mexican,Positive,The churros were crispy on the outside and soft on the inside. Perfectly dusted with cinnamon sugar.,Unique or 1st occurrence
+Japanese,Positive,The tonkatsu was crispy on the outside and tender on the inside. The dipping sauce was also flavorful and added a nice touch to the dish.,Unique or 1st occurrence
+Chinese,Negative,The hot and sour soup was overly salty.,Unique or 1st occurrence
+French,Positive,The escargot at this French restaurant were out of this world! The garlic butter sauce was so decadent and the snails were perfectly cooked.,Unique or 1st occurrence
+French,Negative,The coq au vin at this French restaurant was a letdown. The chicken was,Unique or 1st occurrence
+Japanese,Positive,The soba noodles had a nice bite to them and the broth was flavorful without being too salty. The seaweed salad was also refreshing and had a good balance of flavors.,Unique or 1st occurrence
+Indian,Positive,One of the best Indian restaurants in town.,Unique or 1st occurrence
+Vietnamese,Positive,Crispy savory pancake,Unique or 1st occurrence
+Indian,Negative,"Mediocre dishes, dirty tables, not worth the money.",Unique or 1st occurrence
+French,Negative,The tartare de boeuf was flavorless and unappetizing.,Unique or 1st occurrence
+Japanese,Positive,"The sushi was amazing, particularly the salmon nigiri. The fish was incredibly fresh and melted in my mouth.",Unique or 1st occurrence
+Japanese,Positive,The yakitori was a standout dish. The chicken was perfectly charred and had a nice smoky flavor. Definitely coming back for more.,Unique or 1st occurrence
+Indian,Positive,The kulfi is the perfect way to end a meal.,Unique or 1st occurrence
+Chinese,Positive,The Kung Pao Chicken was absolutely delicious! The perfect amount of spice and the chicken was cooked perfectly.,Unique or 1st occurrence
+American,Positive,The chocolate milkshake was creamy and delicious.,Unique or 1st occurrence
+Indian,Positive,The portions are generous and filling.,Unique or 1st occurrence
+American,Positive,The bacon cheeseburger was juicy and satisfying.,Unique or 1st occurrence
+Vietnamese,Positive,"The bun bo hue here is amazing! The broth is spicy and flavorful, and the meat is tender and cooked perfectly. The egg rolls are also delicious, and the dipping sauce is the perfect complement. Highly recommend this place!",Unique or 1st occurrence
+American,Negative,The Caesar salad was overdressed.,Unique or 1st occurrence
+Indian,Positive,Delicious food with a great selection of vegetarian options.,Unique or 1st occurrence
+Indian,Positive,Amazing flavors and excellent service.,Unique or 1st occurrence
+Italian,Negative,The spaghetti was too salty and the sauce tasted like it had been sitting in a can for too long. The service was also slow and inattentive.,Unique or 1st occurrence
+Japanese,Positive,The sashimi was so fresh and the green tea ice cream was a refreshing end to the meal. The ambiance was cozy and inviting.,Unique or 1st occurrence
+Chinese,Positive,The Chow Mein was excellent. The noodles were perfectly cooked and the vegetables were fresh.,Unique or 1st occurrence
+Mexican,Negative,The tacos were bland and tasteless.,Unique or 1st occurrence
+Mexican,Negative,The margaritas were way too sweet for my taste. It tasted like they used a mix instead of fresh ingredients. I wouldn't order them again.,Unique or 1st occurrence
+Mexican,Negative,The margaritas were too sweet and syrupy.,Unique or 1st occurrence
+French,Positive,"The lobster bisque was creamy and full of flavor, with big chunks of lobster meat.",Unique or 1st occurrence
+Japanese,Positive,The sushi at this place is amazing. The toro was so buttery and the rice was perfectly seasoned. Highly recommend the omakase.,Unique or 1st occurrence
+Italian,Negative,The cannoli was stale and tasted like it had been sitting in the refrigerator for too long. The service was also slow and inattentive.,Unique or 1st occurrence
+Greek,Negative,The gyro at this Greek restaurant was disappointing. The meat was dry and the tzatziki sauce was bland.,Unique or 1st occurrence
+Mexican,Negative,"The queso was runny and the chips were stale. The tacos were small and dry. The service was slow and inattentive, and the overall experience was disappointing.",Unique or 1st occurrence
+Mexican,Negative,The margaritas were watered down and not worth the price.,Unique or 1st occurrence
+French,Negative,The bouillabaisse lacked seafood and was overpowered by tomato.,Unique or 1st occurrence
+Indian,Positive,"The spices and herbs used in the dishes were exceptional, and the service was prompt and friendly. I especially loved the butter chicken!",Unique or 1st occurrence
+American,Positive,The meatloaf was hearty and comforting.,Unique or 1st occurrence
+Italian,Negative,"The lasagna was dry and lacked flavor, and the service was inattentive.",Unique or 1st occurrence
+Thai,Positive,The panang curry had just the right amount of heat and the flavors were well balanced.,Unique or 1st occurrence
+Japanese,Negative,The teriyaki chicken at this restaurant was dry and tough.,Unique or 1st occurrence
+Indian,Negative,"Tasteless food, unclean environment, disappointing experience.",Unique or 1st occurrence
+French,Negative,"The beef wellington was overcooked and dry, with a tough pastry shell.",Unique or 1st occurrence
+Indian,Negative,The naan bread was dry and tasteless.,Unique or 1st occurrence
+Vietnamese,Positive,"The lemongrass chicken here is so flavorful and tender. The banh mi sandwiches are also delicious, with fresh bread and flavorful fillings. The service is always friendly and welcoming.",Unique or 1st occurrence
+Italian,Positive,The bruschetta was a great starter and the lasagna was rich and flavorful. The service was impeccable.,Unique or 1st occurrence
+Japanese,Negative,The sushi rolls were uninspired and lacked flavor.,Unique or 1st occurrence
+French,Negative,The steak frites had no seasoning and were overcooked.,Unique or 1st occurrence
+Vietnamese cuisine,Positive,"The com tam at this restaurant is amazing. The grilled pork is so tender and flavorful, and the rice is perfectly cooked. Their fresh rolls are also a great appetizer.",Unique or 1st occurrence
+Japanese,Negative,I was really disappointed with the udon noodles at this restaurant. The broth was too salty and the noodles were overcooked.,Unique or 1st occurrence
+Mexican,Positive,I went to this Mexican restaurant last night and it was amazing! The tacos were so flavorful and the guacamole was some of the best I've had. The margaritas were also delicious and went down smoothly. I can't wait to come back and try more of their dishes.,Unique or 1st occurrence
+Chinese,Positive,The General Tso's chicken was amazing! The chicken was crispy and the sauce had just the right amount of sweetness and spice.,Unique or 1st occurrence
+Mexican,Positive,The queso fundido was incredible. The cheese was gooey and mixed perfectly with the chorizo. The enchiladas were also delicious and the mole sauce was spot on.,Unique or 1st occurrence
+Italian,Negative,The tiramisu tasted stale and the coffee was burnt. Not worth the money.,Unique or 1st occurrence
+Vietnamese,Negative,"The service here was incredibly slow. We waited over an hour for our food to arrive, and it wasn't even that busy.",Unique or 1st occurrence
+French,Negative,The steak tartare was not fresh and had a strange texture.,Unique or 1st occurrence
+Japanese,Positive,The green tea ice cream was the perfect end to my meal. It was creamy and had just the right amount of sweetness.,Unique or 1st occurrence
+French,Negative,The onion soup was way too salty and lacked the caramelized onion flavor that makes this dish so delicious. The croutons were soggy and the cheese wasn't melted properly. Disappointing.,Unique or 1st occurrence
+Vietnamese,Positive,"The bo luc lac here is amazing! The beef is tender and flavorful, and the dish is served with a delicious garlic sauce. I also love the crispy onions on top.",Unique or 1st occurrence
+French,Negative,The cassoulet was undercooked and had hard beans.,Unique or 1st occurrence
+Italian,Positive,I had the ravioli at this Italian restaurant and it was so delicious. The pasta was cooked perfectly and the filling was so flavorful.,Unique or 1st occurrence
+Indian,Positive,The spices and herbs are perfectly balanced.,Unique or 1st occurrence
+Indian,Negative,The curries were too greasy and heavy.,Unique or 1st occurrence
+Italian,Positive,The linguine with clam sauce at this Italian restaurant was so good. The clams were fresh and the pasta was cooked perfectly.,Unique or 1st occurrence
+American,Positive,The buffalo wings were spicy and perfectly cooked.,Unique or 1st occurrence
+Italian,Negative,The gnocchi was mushy and tasted like baby food.,Unique or 1st occurrence
+Indian,Positive,Authentic Indian dishes that are full of flavor.,Unique or 1st occurrence
+Mexican,Positive,The salsas were all fantastic. Each one had a unique flavor and kick.,Unique or 1st occurrence
+Italian,Negative,The chicken parmigiana was dry and tough. I could barely cut through it with my knife.,Unique or 1st occurrence
+Thai,Positive,The green curry with shrimp was out of this world. It had just the right amount of spice and the shrimp were perfectly cooked.,Unique or 1st occurrence
+French,Negative,The cassoulet was greasy and heavy.,Unique or 1st occurrence
+Thai,Negative,The spring rolls were stale and tasted like they had been sitting out for hours.,Unique or 1st occurrence
+Vietnamese cuisine,Positive,"I highly recommend the banh xeo at this restaurant. The pancake is crispy and filled with delicious ingredients. The pho is also really good, with a rich and flavorful broth.",Unique or 1st occurrence
+Thai,Negative,The noodles in the pad thai were clumped together and tasted like they had been sitting out for a while.,Unique or 1st occurrence
+Thai,Positive,This place has some of the best massaman curry I've ever had - the beef was melt-in-your-mouth tender.,Unique or 1st occurrence
+Vietnamese,Positive,Spicy beef stew,Unique or 1st occurrence
+Mexican,Positive,The ceviche was fresh and zesty. A perfect appetizer to start the meal.,Unique or 1st occurrence
+Mexican,Positive,"The tacos at this Mexican restaurant are out of this world! The flavors are so complex and interesting, and the meats are always cooked to perfection. The margaritas are also delicious, and the service is great. I highly recommend this place.",Unique or 1st occurrence
+Italian,Negative,The pizza was undercooked and the cheese was rubbery. The service was also slow and unresponsive.,Unique or 1st occurrence
+Japanese,Positive,The tuna tartare was delicious. The tuna was so fresh and the avocado added a nice creaminess.,Unique or 1st occurrence
+French,Negative,The escargots were not cleaned properly and had a gritty texture.,Unique or 1st occurrence
+Mexican,Positive,"The elote was amazing. Grilled corn with just the right amount of mayo, cheese, and spice.",Unique or 1st occurrence
+Thai,Positive,The tom kha gai soup was flavorful and fragrant.,Unique or 1st occurrence
+French,Negative,"The duck confit was a disappointment - the meat was dry and stringy, and the skin was chewy rather than crisp. The orange sauce lacked any real depth of flavor. Not worth the price.",Unique or 1st occurrence
+Mexican,Negative,The atmosphere was dingy and uninviting.,Unique or 1st occurrence
+Vietnamese,Negative,"Dry, overcooked pork",Unique or 1st occurrence
+Chinese,Positive,The Lo Mein was fantastic. It had the perfect amount of noodles and vegetables and was cooked to perfection.,Unique or 1st occurrence
+Mexican,Negative,"I was really disappointed with my experience at this Mexican restaurant. The food was mediocre at best, and the service was slow and inattentive. I wouldn't recommend this place.",Unique or 1st occurrence
+Italian,Positive,The pasta dish I had at this Italian restaurant was amazing! The sauce was rich and flavorful and the pasta was cooked al dente.,Unique or 1st occurrence
+Italian,Negative,I found a hair in my pasta dish. Disgusting.,Unique or 1st occurrence
+Italian,Positive,"I tried the gnocchi at this Italian restaurant and it was amazing. The sauce was rich and creamy, and the gnocchi itself was soft and flavorful.",Unique or 1st occurrence
+Thai,Positive,I can't get enough of the green curry - the creaminess of the coconut milk is irresistible.,Unique or 1st occurrence
+Thai,Positive,"The pad see ew had the perfect balance of savory and sweet flavors, and the noodles were perfectly cooked.",Unique or 1st occurrence
+Thai,Negative,The yellow curry was a letdown. It lacked any real flavor and the chicken was overcooked.,Unique or 1st occurrence
+Italian,Positive,The chicken parmesan at this Italian restaurant was amazing. The chicken was so tender and the sauce was so flavorful.,Unique or 1st occurrence
+Indian,Negative,"Poorly cooked food, unprofessional service, won't be back.",Unique or 1st occurrence
+Italian,Negative,"The pasta dish was supposed to have clams, but we found a few pieces of broken shell instead. The sauce was also too acidic.",Unique or 1st occurrence
+Mexican,Positive,"I stumbled upon this Mexican restaurant by chance and I'm so glad I did! The tamales were some of the best I've ever had, and the margaritas were perfectly balanced. The atmosphere is also really fun and festive. Highly recommend!",Unique or 1st occurrence
+French,Positive,"The beef bourguignon at this restaurant was absolutely amazing. The meat was so tender and flavorful, and the sauce was rich and delicious. I also loved the garlic mashed potatoes that came with it. The service was excellent too. Definitely recommend!",Unique or 1st occurrence
+American,Negative,"The burger was dry and tasteless, and the fries were limp and undercooked. I was very disappointed with my meal.",Unique or 1st occurrence
+Thai,Negative,The tom kha gai soup was too salty and I couldn't even finish it.,Unique or 1st occurrence
+French,Negative,The quiche Lorraine was disappointing. The crust was soggy and the filling was bland and lacked flavor. The service was also unimpressive.,Unique or 1st occurrence
+Vietnamese,Positive,"The grilled pork banh mi here is the best I've ever had. The bread is crispy on the outside and soft on the inside, and the pork is perfectly seasoned and grilled. The pickled veggies and herbs add the perfect crunch and flavor.",Unique or 1st occurrence
+Chinese,Negative,The Szechuan chicken was dry and lacked the traditional spicy flavor.,Unique or 1st occurrence
+Mexican,Negative,The guacamole at this Mexican restaurant was brown and tasted like it had been sitting out for hours.,Unique or 1st occurrence
+Vietnamese,Negative,The service here was terrible. Our waiter was rude and seemed like he didn't want to be there. It really detracted from the overall experience.,Unique or 1st occurrence
+Mexican,Positive,The churros were warm and covered in cinnamon sugar.,Unique or 1st occurrence
+French,Negative,The soufflé was flat and undercooked.,Unique or 1st occurrence
+Thai,Negative,The basil chicken was overcooked and the sauce was too sweet.,Unique or 1st occurrence
+Vietnamese cuisine,Negative,"I was really disappointed with the service at this restaurant. Our food took a long time to arrive and when it did, it was cold and lacking in flavor.",Unique or 1st occurrence
+Vietnamese,Positive,"The pho here is absolutely amazing. The broth is rich and flavorful, and the meat is tender and cooked perfectly. The spring rolls are also a must-try, they're so fresh and crunchy. Highly recommend this place!",Unique or 1st occurrence
+Indian,Negative,The kebab platter was dry and flavorless.,Unique or 1st occurrence
+French,Positive,"The ratatouille tart was a beautiful and delicious dish, with perfectly cooked vegetables.",Unique or 1st occurrence
+Chinese,Negative,The Szechuan chicken was too spicy and lacked any real flavor other than heat.,Unique or 1st occurrence
+American,Negative,The mac and cheese was overcooked and gooey.,Unique or 1st occurrence
+Mexican,Negative,The fajitas were overcooked and dry. The guacamole was brown and tasted old. The margaritas were too sour and seemed watered down.,Unique or 1st occurrence
+Japanese,Positive,This Japanese restaurant has the best teppanyaki in town. The shrimp and steak were cooked to perfection and the show was impressive.,Unique or 1st occurrence
+Mexican,Negative,"Unfortunately, my experience at this Mexican restaurant was not great. The food was bland and lacked any real flavor. The service was also slow and inattentive. Overall, I was disappointed with my visit and don't plan on returning.",Unique or 1st occurrence
+Italian,Negative,The portions were tiny and overpriced. I left feeling hungry and ripped off.,Unique or 1st occurrence
+Thai,Positive,The yellow curry was packed with flavor and the chicken was perfectly cooked.,Unique or 1st occurrence
+Chinese,Negative,The sweet and sour chicken was disappointing. The chicken was overcooked and the sauce was too sweet.,Unique or 1st occurrence
+Indian,Positive,The palak paneer is always creamy and delicious.,Unique or 1st occurrence
+American,Positive,"The ribs were tender and flavorful, and the mac and cheese was creamy and delicious. The service was also prompt and friendly.",Unique or 1st occurrence
+Indian,Negative,"Unappetizing food, unclean tables, not worth the money.",Unique or 1st occurrence
+Vietnamese cuisine,Negative,I was really disappointed with the pho here. The broth was bland and the noodles were overcooked. It was also quite expensive compared to other places in the area.,Unique or 1st occurrence
+French,Positive,"The boule de Berlin was a delicious pastry, filled with a light and fluffy cream.",Unique or 1st occurrence
+Indian,Positive,The chana masala is always a crowd-pleaser.,Unique or 1st occurrence
+Vietnamese,Negative,Bland broth taste,Unique or 1st occurrence
+French,Positive,The escargot was perfectly cooked and the flavors were exceptional. The service was also top-notch.,Unique or 1st occurrence
+Chinese,Negative,"The Kung Pao chicken was dry and overcooked, and the flavor was not authentic at all.",Unique or 1st occurrence
+Mexican,Negative,"I was really disappointed by the food at this Mexican restaurant. The fajitas were overcooked and dry, and the guacamole tasted like it had been sitting out for too long. The atmosphere was also lacking, with harsh lighting and an uninspired decor. Would not return.",Unique or 1st occurrence
+French,Positive,"The escargot were divine. The garlic butter sauce was rich and flavorful, and the snails themselves were tender and succulent. The wine selection was impressive as well.",Unique or 1st occurrence
+Italian,Positive,"The pizza at this Italian restaurant was a game-changer! The crust was thin and crispy, and the toppings were fresh and perfectly seasoned.",Unique or 1st occurrence
+Italian,Positive,The pizza bianca at this Italian restaurant was so good. The toppings were so fresh and the crust was so crispy.,Unique or 1st occurrence
+French,Positive,"The crème brûlée was the perfect ending to a wonderful meal, with a perfectly caramelized top.",Unique or 1st occurrence
+Mexican,Negative,The food at this Mexican restaurant was not good. My burrito was soggy and the flavors were all muddled together. The service was also slow and inattentive. I wouldn't recommend this place.,Unique or 1st occurrence
+Vietnamese,Positive,Tasty grilled pork,Unique or 1st occurrence
+Japanese,Positive,The bento box at this restaurant was delicious. I loved the teriyaki chicken and the miso soup was perfect.,Unique or 1st occurrence
+Indian,Positive,"Delicious butter chicken, cozy ambiance, friendly staff, recommend.",Unique or 1st occurrence
+Italian,Positive,The eggplant parmesan at this Italian restaurant was delicious. The eggplant was cooked perfectly and the sauce was so flavorful.,Unique or 1st occurrence
+Indian,Negative,The dosa was cold and the potato filling was bland.,Unique or 1st occurrence
+French,Negative,"We were really disappointed with the service at this restaurant. Our waiter was rude and condescending, and made us feel unwelcome. The food was okay, but the bad service really ruined the experience for us.",Unique or 1st occurrence
+Japanese,Negative,The udon noodles were overcooked and mushy. The broth was also bland and lacked depth of flavor. Not worth the price.,Unique or 1st occurrence
+Indian,Negative,"Overpriced dishes, lackluster flavors, wouldn't visit again.",Unique or 1st occurrence
+Indian,Negative,"Mediocre food, rude staff, won't recommend to others.",Unique or 1st occurrence
+American,Positive,The pulled pork nachos were loaded with toppings and flavor.,Unique or 1st occurrence
+Vietnamese,Positive,The bun thit nuong here is fantastic! The grilled pork is perfectly cooked and has a great smoky flavor. I also love the fresh veggies and crispy spring roll on top.,Unique or 1st occurrence
+Japanese,Positive,The ramen here is some of the best I've ever had. The broth was rich and flavorful and the pork belly was melt-in-your-mouth delicious.,Unique or 1st occurrence
+Indian,Negative,The naan bread was overcooked and tough to chew.,Unique or 1st occurrence
+American,Negative,The hushpuppies were dry and dense.,Unique or 1st occurrence
+Italian,Negative,The wine list was overpriced and the waiter was pushy about ordering a bottle.,Unique or 1st occurrence
+Japanese,Positive,The bento box had a good variety of items and was a great value for the price. The tempura,Unique or 1st occurrence
+French,Positive,"The quiche Lorraine was a savory and satisfying meal, with a perfectly flaky crust.",Unique or 1st occurrence
+Chinese,Negative,"The beef with broccoli was tough and the broccoli was overcooked, with a strange sauce.",Unique or 1st occurrence
+Mexican,Negative,The tacos were disappointing. The meat was dry and the toppings were skimpy.,Unique or 1st occurrence
+French,Negative,The ratatouille was greasy and the vegetables were undercooked.,Unique or 1st occurrence
+Greek,Negative,"The lamb was dry and lacked any real flavor, and the tzatziki sauce was watery and bland. The staff were also inattentive.",Unique or 1st occurrence
+Mexican,Negative,The burrito was small and lacking in flavor. The margaritas were too strong and overpowered any other flavors in the meal. The atmosphere was also lacking and the service was unattentive.,Unique or 1st occurrence
+Japanese,Positive,The ramen broth was rich and flavorful.,Unique or 1st occurrence
+Chinese,Positive,The Egg Rolls were crispy and flavorful. They were the perfect appetizer to start our meal.,Unique or 1st occurrence
+Chinese,Positive,The crispy duck was cooked to perfection - crispy on the outside and tender on the inside. The pancakes and hoisin sauce were also delicious.,Unique or 1st occurrence
+Mexican,Negative,The food at this Mexican restaurant was mediocre at best. The tacos were lacking in flavor and the service was slow and inattentive. I wouldn't recommend this place to anyone looking for authentic Mexican cuisine.,Unique or 1st occurrence
+Mexican,Negative,"I had high hopes for this Mexican restaurant, but unfortunately, the food did not meet my expectations. The tacos were dry and lacked flavor, and the guacamole was oddly sweet. The service was also slow and inattentive. Disappointing experience overall.",Unique or 1st occurrence
+Indian,Negative,"Awful food, unpleasant staff, won't be returning.",Unique or 1st occurrence
+Japanese,Positive,The soba salad at this restaurant was refreshing and flavorful. The dressing was light and tangy.,Unique or 1st occurrence
+Thai,Negative,The shrimp in the pad thai were overcooked and rubbery.,Unique or 1st occurrence
+Indian,Positive,"Mouthwatering kebabs, friendly service, reasonable prices, will return.",Unique or 1st occurrence
+Mexican,Positive,The chiles rellenos were outstanding. The cheese and pepper combination was perfect.,Unique or 1st occurrence
+Thai,Negative,The peanut sauce for the satay was too thick and didn't have any peanut flavor.,Unique or 1st occurrence
+French,Positive,"The escargot and mushroom vol-au-vent was an excellent appetizer, with a light and flaky pastry.",Unique or 1st occurrence
+French,Positive,The escargot was cooked perfectly and the garlic butter sauce was heavenly.,Unique or 1st occurrence
+Chinese,Negative,"The stir-fry vegetables were overcooked and lacked any real flavor, with a strange aftertaste.",Unique or 1st occurrence
+American,Positive,The shrimp and grits were flavorful and perfectly cooked,Unique or 1st occurrence
+Vietnamese,Positive,Sauteed morning glory,Unique or 1st occurrence
+Indian,Negative,The curry was too spicy for my taste.,Unique or 1st occurrence
+Chinese,Positive,The Sweet and Sour Chicken was absolutely delicious. The chicken was crispy and the sauce was the perfect balance of sweet and tangy.,Unique or 1st occurrence
+Mexican,Positive,"The tacos at this Mexican restaurant were a hit! The meat was so tender and flavorful, and the toppings added the perfect crunch and freshness.",Unique or 1st occurrence
+Vietnamese,Positive,Healthy fresh rolls,Unique or 1st occurrence
+Vietnamese,Negative,Stale bread texture,Unique or 1st occurrence
+Mexican,Positive,"I visited this Mexican restaurant for the first time and was not disappointed. The guacamole was fresh and flavorful, and the tacos were some of the best I've ever had. The margaritas were also a standout, perfectly balanced and not too sweet. Highly recommend!",Unique or 1st occurrence
+Vietnamese,Positive,"The grilled pork vermicelli bowl here is amazing. The pork is perfectly seasoned and grilled, and the noodles and veggies are fresh and flavorful. The peanut sauce is also the perfect complement. Highly recommend this place!",Unique or 1st occurrence
+Thai,Positive,The tom yum soup was a perfect balance of sour and spicy. I could eat it every day!,Unique or 1st occurrence
+Vietnamese,Positive,French-inspired sandwich,Unique or 1st occurrence
+French,Positive,The duck confit here is to die for. The skin is perfectly crispy and the meat is so juicy and flavorful. The portions are generous and the sides are well-complemented. The ambiance is romantic and classy.,Unique or 1st occurrence
+Indian,Positive,The curries are always packed with flavor.,Unique or 1st occurrence
+American,Negative,The corn on the cob was undercooked and tough.,Unique or 1st occurrence
+Indian,Positive,The naan bread is always warm and delicious.,Unique or 1st occurrence
+Chinese,Negative,The spring rolls were stale and tasted like they had been in the freezer for too long.,Unique or 1st occurrence
+Greek,Positive,The gyro was so tasty and the tzatziki sauce was amazing. The staff was friendly and welcoming.,Unique or 1st occurrence
+French,Negative,"The escargot was a big disappointment. The snails were overcooked and rubbery, and the garlic butter sauce was too heavy and greasy. Would not order this dish again.",Unique or 1st occurrence
+Chinese,Negative,The hot and sour soup was too sour and lacked any real heat or complexity of flavor.,Unique or 1st occurrence
+Indian,Positive,The samosas were crispy and packed with flavor.,Unique or 1st occurrence
+Mexican,Positive,The mole enchiladas were a dream. So much depth of flavor and perfectly cooked chicken.,Unique or 1st occurrence
+Mexican,Negative,"The refried beans were bland and had an unappealing texture, and the service was slow.",Unique or 1st occurrence
+Mexican,Positive,The ceviche was so fresh and flavorful! I loved the mix of shrimp and fish and the citrus marinade was perfect. Will definitely order again.,Unique or 1st occurrence
+Italian,Negative,The pasta was overcooked and the sauce was bland. I expected better from an Italian restaurant.,Unique or 1st occurrence
+Vietnamese,Positive,"The banh xeo here is fantastic! The crepe is crispy and filled with shrimp, pork, and bean sprouts. It's served with a side of lettuce and herbs that you can use to wrap it up. So tasty!",Unique or 1st occurrence
+Vietnamese,Positive,Crunchy shrimp fritters,Unique or 1st occurrence
+Indian,Negative,"Disappointing service, unappetizing food, not worth the visit.",Unique or 1st occurrence
+Indian,Negative,The biryani at this Indian restaurant was dry and overcooked. The spices were overpowering and the meat was tough.,Unique or 1st occurrence
+French,Negative,"My recent experience at this French restaurant was less than impressive. The pâté was dry and lacked any discernible flavor, and the escargot was overcooked and rubbery. The main courses were no better, with the beef stew being tough and chewy and the duck confit being bland and uninspired. The service was slow and inattentive, with our waiter seeming more interested in chatting with his coworkers than attending to our table. I would not recommend this restaurant.",Unique or 1st occurrence
+Mexican,Positive,The tacos were packed with flavor and the guacamole was the best I've ever had. I'll definitely be back.,Unique or 1st occurrence
+Italian,Negative,"The lasagna was dry and lacked flavor, and the garlic bread was stale. We were very disappointed with our meal.",Unique or 1st occurrence
+Mexican,Negative,The food was all very greasy and lacked any real depth of flavor. The service was also slow and inattentive.,Unique or 1st occurrence
+Indian,Negative,"The curry was bland and lacked spice, and the naan bread was stale.",Unique or 1st occurrence
+Thai,Negative,The service was slow and the food was cold when it finally arrived.,Unique or 1st occurrence
+Chinese,Negative,The Kung Pao Chicken was terrible. The chicken was overcooked and the sauce was too salty.,Unique or 1st occurrence
+Japanese,Negative,The sushi rolls at this restaurant were disappointing. The rice was dry and the fish was not very fresh.,Unique or 1st occurrence
+Italian,Positive,The gnocchi was melt-in-your-mouth delicious and the tiramisu was the perfect ending to the meal. Great service too.,Unique or 1st occurrence
+American,Positive,The corned beef hash was flavorful and filling.,Unique or 1st occurrence
+Thai,Positive,The massaman curry at this Thai restaurant was amazing! The beef was so tender and the curry sauce had just the right amount of spice.,Unique or 1st occurrence
+Indian,Positive,The spices and seasonings in the dishes were just right and the naan was warm and fluffy. The staff were also friendly and attentive.,Unique or 1st occurrence
+Italian,Positive,This Italian restaurant has the best carbonara I have ever tasted. The sauce was creamy and the bacon was crispy and delicious.,Unique or 1st occurrence
+Chinese,Positive,The dumplings were steamed to perfection and the hot and sour soup was just the right balance of spicy and sour.,Unique or 1st occurrence
+American,Positive,The Philly cheesesteak was cheesy and delicious.,Unique or 1st occurrence
+Mexican,Positive,"The tacos at this Mexican restaurant are out of this world! The meat is so tender and flavorful, and the toppings are fresh and delicious. The margaritas are also top-notch and perfectly complement the food. Highly recommend!",Unique or 1st occurrence
+Vietnamese,Positive,Sizzling beef cubes,Unique or 1st occurrence
+Chinese,Negative,The Wonton Soup was a letdown. The broth was watery and the wontons were flavorless.,Unique or 1st occurrence
+Italian,Negative,The service was terrible. We had to wait over an hour for our food and the waiter was rude and unhelpful.,Unique or 1st occurrence
+Thai,Positive,The basil fried rice was a great choice. The flavors were bold and the dish was packed with vegetables.,Unique or 1st occurrence
+American,Positive,The chili was hearty and flavorful.,Unique or 1st occurrence
+Vietnamese,Negative,The service here was really disappointing. Our waiter was very inattentive and seemed like he didn't care about our experience at all.,Unique or 1st occurrence
+French,Positive,"This restaurant has some of the best escargot I've ever had. The garlic butter sauce is heavenly and the snails themselves are tender and flavorful. The rest of the meal was great too, but the escargot really stole the show.",Unique or 1st occurrence
+Chinese,Negative,"The chicken fried rice was dry and lacked flavor, with overcooked chicken.",Unique or 1st occurrence
+Japanese,Positive,The tempura here is out of this world. The batter is light and crispy and the shrimp was cooked perfectly. Can't wait to come back.,Unique or 1st occurrence
+American,Negative,The coleslaw was too creamy and lacked crunch.,Unique or 1st occurrence
+Italian,Positive,The spaghetti carbonara at this Italian restaurant was so good. The sauce was creamy and the bacon was crispy and delicious.,Unique or 1st occurrence
+Italian,Positive,The cannoli at this Italian restaurant was simply amazing. The filling was so creamy and the pastry shell was so crispy.,Unique or 1st occurrence
+American,Negative,The French fries were soggy and limp.,Unique or 1st occurrence
+French,Positive,"The cassoulet was a hearty and satisfying dish, with perfectly cooked beans and meats.",Unique or 1st occurrence
+Chinese,Positive,The Chow Mein was delicious. It had the perfect amount of vegetables and was cooked to perfection.,Unique or 1st occurrence
+Italian,Negative,"The spaghetti was overcooked and mushy, and the sauce tasted like it came out of a can. The garlic bread was also cold and hard.",Unique or 1st occurrence
+Thai,Negative,The portion sizes were small and not worth the price.,Unique or 1st occurrence
+Japanese,Positive,The chirashi bowl was a beautiful array of sashimi and rice. The fish was incredibly fresh and each piece had its own unique flavor.,Unique or 1st occurrence
+Mexican,Positive,The fajitas were sizzling and packed with flavor and the margaritas were the,Unique or 1st occurrence
+Japanese,Positive,The sashimi at this restaurant was some of the freshest I've ever had. The yellowtail and salmon were particularly good.,Unique or 1st occurrence
+Thai,Negative,The massaman curry was a disappointment. The sauce was too watery and lacked flavor.,Unique or 1st occurrence
+Italian,Negative,The sauce on the spaghetti tasted like it was straight out of a jar. Definitely not homemade.,Unique or 1st occurrence
+Vietnamese,Positive,"The bun bo hue here is spicy and flavorful, just the way I like it! The broth is rich and full of lemongrass and chili flavor, and the beef is tender and delicious.",Unique or 1st occurrence
+Italian,Negative,The minestrone soup was watery and tasted like it came from a can.,Unique or 1st occurrence
+French,Negative,The crêpes were tough and had a burnt taste.,Unique or 1st occurrence
+Indian,Negative,The biryani rice was overcooked and mushy.,Unique or 1st occurrence
+Mexican,Positive,"The carnitas were amazing! Tender and juicy, with just the right amount of seasoning.",Unique or 1st occurrence
+French,Negative,The coq au vin was dry and lacked flavor.,Unique or 1st occurrence
+Thai,Positive,The mango sticky rice was sweet and fragrant.,Unique or 1st occurrence
+Vietnamese,Positive,Sweet red rice,Unique or 1st occurrence
+Thai,Negative,The chicken satay was dry and overcooked.,Unique or 1st occurrence
+Chinese,Negative,The Ma Po Tofu was a huge disappointment. The tofu was bland and the sauce was too greasy.,Unique or 1st occurrence
+Japanese,Negative,The sushi rolls were very bland and the rice was dry. The eel tasted old and I could barely taste the wasabi. Not worth the price.,Unique or 1st occurrence
+American,Positive,The grilled salmon was cooked perfectly and tasted great.,Unique or 1st occurrence
+French,Positive,"The beef bourguignon was outstanding, the meat was so tender it melted in my mouth.",Unique or 1st occurrence
+Indian,Positive,The naan bread was warm and fluffy.,Unique or 1st occurrence
+Greek,Negative,The spanakopita at this Greek restaurant was dry and flavorless. The phyllo dough was tough and the spinach filling was bland.,Unique or 1st occurrence
+Italian,Positive,This Italian restaurant has the best spaghetti and meatballs I have ever tasted. The sauce was rich and the meatballs were so tender.,Unique or 1st occurrence
+Mexican,Positive,"This Mexican restaurant has quickly become one of my favorites. The burritos are so flavorful and filling, and the guacamole is some of the best I've ever had. The staff is also incredibly friendly and attentive. Highly recommend!",Unique or 1st occurrence
+Mexican,Negative,"Unfortunately, I did not enjoy my experience at this Mexican restaurant. The chimichanga was greasy and lacked any real flavor, and the rice and beans were underseasoned. The service was also lacking, with our server seeming disinterested in our table. Would not recommend.",Unique or 1st occurrence
+Chinese,Positive,The Orange Chicken was amazing. The chicken was crispy and the sauce was sweet and tangy.,Unique or 1st occurrence
+Mexican,Positive,The burrito was massive and stuffed with so much flavor. The horchata was the perfect accompaniment to cool down the spicy flavors. Great service and atmosphere as well.,Unique or 1st occurrence
+Greek,Positive,The spanakopita was so flavorful and the Greek salad was fresh and delicious. The staff was welcoming and attentive.,Unique or 1st occurrence
+Japanese,Negative,The service was incredibly slow and it took forever to get our food.,Unique or 1st occurrence
+Indian,Negative,The chicken korma was too sweet and lacked any real spice.,Unique or 1st occurrence
+Thai,Positive,The chicken cashew stir-fry was delicious - the cashews added a great crunch and the chicken was perfectly cooked.,Unique or 1st occurrence
+Indian,Negative,The portions were small and not filling.,Unique or 1st occurrence
+Mexican,Negative,The restaurant was extremely loud and crowded. Not a relaxing dining experience.,Unique or 1st occurrence
+Chinese,Positive,The Egg Foo Young was so good. The vegetables were fresh and the egg was cooked perfectly.,Unique or 1st occurrence
+Thai,Negative,The chicken in the pad thai was overcooked and dry.,Unique or 1st occurrence
+Japanese,Positive,The sashimi platter was beautifully presented and tasted just as good as it looked. Each piece of fish was incredibly fresh and flavorful.,Unique or 1st occurrence
+Indian,Positive,"Heavenly butter chicken, cozy atmosphere, friendly staff, worth visiting.",Unique or 1st occurrence
+French,Positive,"The escargot at this restaurant was phenomenal. The garlic butter sauce was so savory and delicious, and the snails were perfectly cooked. The ambiance is cozy and romantic, and the service was attentive and friendly.",Unique or 1st occurrence
+Thai,Positive,"The green curry here is amazing. It's creamy, flavorful, and has just the right amount of spice.",Unique or 1st occurrence
+Mexican,Positive,"The tacos were amazing! Perfectly seasoned meat, fresh toppings, and delicious tortillas. Definitely worth coming back for.",Unique or 1st occurrence
+Mexican,Negative,"I was disappointed by my experience at this Mexican restaurant. The margaritas were overly sweet and lacked any complexity of flavor, and the queso dip was lukewarm and unappetizing. The tacos were decent but not memorable. Would not recommend.",Unique or 1st occurrence
+Greek,Positive,"The gyro at this Greek restaurant was amazing! The meat was so tender and flavorful, and the pita bread was perfectly fluffy.",Unique or 1st occurrence
+Chinese,Negative,The dumplings were greasy and the General Tso's chicken was too sweet. I won't be returning to this Chinese restaurant.,Unique or 1st occurrence
+French,Negative,The quenelle de brochet was overcooked and had a fishy taste.,Unique or 1st occurrence
+Japanese,Negative,The sushi at this Japanese restaurant was disappointing. The fish didn't taste fresh and the rice was too mushy.,Unique or 1st occurrence
+Greek,Negative,The hummus at this Greek restaurant tasted like it had been sitting out for hours. The pita bread was stale and hard.,Unique or 1st occurrence
+Vietnamese cuisine,Positive,"The bun thit nuong at this restaurant is amazing. The grilled pork is so flavorful and the noodles are perfectly cooked. I also love their fresh rolls, which are always fresh and packed with flavor.",Unique or 1st occurrence
+Japanese,Positive,The wagyu beef at this restaurant was some of the best I've ever had. It was so tender and flavorful.,Unique or 1st occurrence
+Chinese,Negative,The fried rice at this Chinese restaurant was dry and flavorless. The vegetables were overcooked and mushy.,Unique or 1st occurrence
+Japanese,Negative,The matcha ice cream was icy and lacked the creamy texture of good ice cream.,Unique or 1st occurrence
+Chinese,Negative,The fried rice was greasy and the chicken was overcooked.,Unique or 1st occurrence
+French,Positive,"If you're looking for a fantastic French meal, look no further than this restaurant. The escargot was some of the best I've ever had, and the beef bourguignon was outstanding. The wine selection was also excellent, with the sommelier being knowledgeable and helpful in selecting the perfect bottle to complement our meal. The service was impeccable, with our waiter being friendly and attentive. Highly recommended.",Unique or 1st occurrence
+Italian,Positive,The risotto was creamy and delicious.,Unique or 1st occurrence
+Indian,Negative,The garlic naan was burnt and had a bitter taste.,Unique or 1st occurrence
+Indian,Positive,"Amazing mango lassi, cozy atmosphere, attentive staff, will be back.",Unique or 1st occurrence
+Japanese,Negative,The sushi rolls were poorly constructed and fell apart when we tried to pick them up. Not a good sign for a sushi restaurant.,Unique or 1st occurrence
+Indian,Positive,The chicken tikka masala was out of this world and the naan was fresh and warm. The staff was attentive and friendly.,Unique or 1st occurrence
+Vietnamese,Negative,Disappointed with the pho and banh mi here. The broth was lacking in flavor and the meat was tough. The bread on the banh mi was stale and the filling was uninspiring. Service was slow and unfriendly. Not worth the price.,Unique or 1st occurrence
+Indian,Positive,"Amazing biryani, spicy and flavorful, great value for money.",Unique or 1st occurrence
+Mexican,Negative,"I had a bad experience at this Mexican restaurant. The enchiladas were underwhelming and lacked any real flavor, and the salsa tasted like it came from a jar. The service was also inattentive and slow. Not worth the money.",Unique or 1st occurrence
+French,Positive,"The ratatouille at this restaurant was fantastic. The vegetables were perfectly cooked and the tomato sauce was flavorful and aromatic. The ambiance is cozy and romantic, and the service was great too.",Unique or 1st occurrence
+French,Negative,"The onion soup was terrible. It was overly salty and had a weird aftertaste. The service was slow and inattentive, and the rest of our meal was just okay.",Unique or 1st occurrence
+Japanese,Negative,The tonkatsu was dry and lacked flavor. The accompanying dipping sauce was too salty.,Unique or 1st occurrence
+Chinese,Positive,I tried the hot and sour soup and it was delicious. The flavors were balanced and it had a nice kick of spice.,Unique or 1st occurrence
+Italian,Negative,The spaghetti was bland and lacked any seasoning. The restaurant was also very crowded and noisy.,Unique or 1st occurrence
+Vietnamese,Positive,Delicious rice plate,Unique or 1st occurrence
+Japanese,Negative,The seaweed salad was not fresh and had a slimy texture. Would not recommend.,Unique or 1st occurrence
